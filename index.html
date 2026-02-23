@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>রক্তে লেখা শেষ কথা — ১৯৫২</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+Bengali:wght@300;400;600;700&family=Noto+Serif+Bengali:wght@400;700;900&display=swap" rel="stylesheet"> 
+<style>
+:root {
+  --crimson: #8B0000;
+  --revolution: #C41E3A;
+  --deep-red: #6B0000;
+  --forest: #2D5016;
+  --olive: #4A6741;
+  --sage: #6B8F5E;
+  --gold: #C8973A;
+  --aged-gold: #D4A847;
+  --ochre: #B5832A;
+  --night: #0A0A0D;
+  --charcoal: #111115;
+  --dark: #0D0D12;
+  --stone: #1A1A20;
+  --fog: #252530;
+  --ash: #7A7A8A;
+  --parchment: #E8DCC8;
+  --cream: #F0E6D0;
+  --white: #F5EFE0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--night); color: var(--white);
+  font-family: 'EB Garamond', Georgia, serif;
+  overflow-x: hidden;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='32' viewBox='0 0 28 32'%3E%3Cpath d='M7 1 C7 1 7 17 7 19 L4.5 16.5 C3.5 15.5 1.5 16 1.5 17.5 L7 25 C8 27 10 28 12 28 L18 28 C21 28 23 26 23 23 L23 11 C23 9.5 21 9 20 10 L20 7 C20 5.5 18 5 17 6 L17 4 C17 2.5 15 2 14 3 L14 1 C14 -0.5 7 -0.5 7 1Z' fill='%23C41E3A' stroke='%238B0000' stroke-width='1'/%3E%3C/svg%3E") 7 1, pointer;
+}
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  padding: 0.9rem 2rem; display: flex; justify-content: space-between; align-items: center;
+  background: linear-gradient(to bottom, rgba(10,10,13,0.97), transparent);
+  border-bottom: 1px solid rgba(139,0,0,0.2);
+}
+
+/* ── CHANGED: nav brand now Bengali ── */
+.nav-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.nav-brand-bn {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+}
+.nav-brand-en {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.68rem;
+  font-style: italic;
+  font-weight: 400;
+  color: rgba(200,151,58,0.45);
+  letter-spacing: 2px;
+}
+
+.nav-links { display: flex; gap: 1.2rem; list-style: none; align-items: center; flex-wrap: wrap; }
+.nav-links a { color: var(--ash); text-decoration: none; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; transition: color 0.3s; }
+.nav-links a:hover { color: var(--gold); }
+#soundBtn {
+  background: rgba(139,0,0,0.3); border: 1px solid rgba(196,30,58,0.4);
+  color: var(--gold); padding: 0.3rem 0.7rem; border-radius: 2px;
+  font-size: 0.72rem; cursor: pointer; transition: all 0.3s; font-family: 'EB Garamond';
+}
+#soundBtn:hover { background: rgba(139,0,0,0.6); }
+
+/* DID YOU KNOW */
+.dyk-card {
+  position: fixed; right: -300px; top: 50%; transform: translateY(-50%);
+  width: 270px; background: linear-gradient(135deg, #1a0f0a, #0f1208);
+  border: 1px solid var(--gold); border-right: none;
+  padding: 1.1rem 1.3rem; z-index: 150; transition: right 0.5s cubic-bezier(0.34,1.56,0.64,1);
+  border-radius: 3px 0 0 3px;
+}
+.dyk-card.show { right: 0; }
+.dyk-label { font-size: 0.62rem; letter-spacing: 0.3em; color: var(--gold); text-transform: uppercase; margin-bottom: 0.5rem; }
+.dyk-text { font-style: italic; color: var(--parchment); font-size: 0.9rem; line-height: 1.6; }
+.dyk-close { position: absolute; top: 0.4rem; right: 0.4rem; background: none; border: none; color: var(--ash); cursor: pointer; font-size: 0.9rem; padding: 0.2rem 0.4rem; }
+.dyk-close:hover { color: var(--white); }
+
+/* HERO */
+#hero { height: 100vh; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.sky {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 20%, rgba(139,0,0,0.45) 0%, transparent 50%),
+              radial-gradient(ellipse at 70% 80%, rgba(45,80,22,0.3) 0%, transparent 50%),
+              linear-gradient(to bottom, #0D0005, #0D0D12 40%, #100A05 100%);
+}
+.march-layer { position: absolute; bottom: 0; left: 0; right: 0; height: 42%; overflow: hidden; }
+.march-ground { position: absolute; bottom: 0; left: 0; right: 0; height: 55px; background: linear-gradient(to top, #050305, #0A060A, transparent); }
+.silhouette-group { position: absolute; bottom: 35px; display: flex; align-items: flex-end; gap: 8px; animation: marchR 22s linear infinite; }
+.silhouette-group2 { animation: marchR 30s linear infinite; animation-delay: -15s; bottom: 30px; opacity: 0.45; filter: blur(1px); transform: scale(0.65); }
+@keyframes marchR { 0%{transform:translateX(-700px)} 100%{transform:translateX(120vw)} }
+.figure { display: flex; flex-direction: column; align-items: center; animation: marchBob 0.65s ease-in-out infinite alternate; }
+.figure:nth-child(odd) { animation-delay: -0.32s; }
+@keyframes marchBob { 0%{transform:translateY(0) rotate(-1deg)} 100%{transform:translateY(-4px) rotate(1deg)} }
+.fig-head { width: 11px; height: 11px; border-radius: 50%; background: #1a0a0d; }
+.fig-torso { width: 9px; height: 20px; border-radius: 2px; }
+.fig-legs { width: 11px; height: 15px; background: linear-gradient(90deg, #100608 50%, #0d0508 50%); border-radius: 0 0 2px 2px; }
+.fig-banner {
+  position: absolute; top: -32px; right: -4px; width: 42px; height: 22px;
+  background: var(--crimson); display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Sans Bengali'; font-size: 5px; color: white; text-align: center; line-height: 1.2;
+  animation: bWave 1.6s ease-in-out infinite alternate; transform-origin: left center;
+}
+.fig-banner::before { content: ''; position: absolute; left: -13px; top: 50%; transform: translateY(-50%); width: 13px; height: 2px; background: #3a1515; }
+@keyframes bWave { 0%{transform:skewY(-2deg) scaleX(1)} 100%{transform:skewY(2deg) scaleX(0.94)} }
+.fig-sign { position: absolute; top: -26px; left: -4px; width: 28px; height: 20px; display: flex; align-items: center; justify-content: center; font-family: 'Noto Sans Bengali'; font-size: 4.5px; color: white; text-align: center; line-height: 1.3; animation: sWave 1.9s ease-in-out infinite alternate; }
+@keyframes sWave { 0%{transform:rotate(-3deg)} 100%{transform:rotate(3deg)} }
+
+.letters-rain { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.letter { position: absolute; top: -50px; font-family: 'Noto Sans Bengali'; animation: fall linear infinite; user-select: none; }
+@keyframes fall { 0%{transform:translateY(-50px) rotate(0deg);opacity:0} 10%{opacity:1} 90%{opacity:0.2} 100%{transform:translateY(110vh) rotate(25deg);opacity:0} }
+
+.hero-content { position: relative; z-index: 10; text-align: center; padding: 2rem; }
+.hero-eyebrow { font-family: 'Noto Sans Bengali'; font-size: 1.05rem; color: var(--revolution); letter-spacing: 0.2em; opacity: 0; animation: fadeUp 1s 0.5s forwards; margin-bottom: 0.8rem; display: block; }
+
+/* ── CHANGED: hero title now Bengali ── */
+.hero-title-wrap { opacity: 0; animation: fadeUp 1s 1s forwards; margin-bottom: 0.8rem; }
+.hero-title-line1 {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: clamp(3.2rem, 9vw, 7.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: #DC143C;
+  display: block;
+  text-shadow: 0 0 40px rgba(220,20,60,0.4);
+  animation: glowPulse 3s ease infinite 2.5s;
+}
+.hero-title-line2 {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: clamp(3.2rem, 9vw, 7.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--white);
+  display: block;
+}
+.hero-title-sub {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(0.78rem, 1.6vw, 1rem);
+  color: rgba(245,239,224,0.25);
+  letter-spacing: 4px;
+  display: block;
+  margin-top: 10px;
+}
+@keyframes glowPulse {
+  0%,100% { text-shadow: 0 0 30px rgba(220,20,60,0.3); }
+  50%      { text-shadow: 0 0 65px rgba(220,20,60,0.65); }
+}
+
+.hero-year { font-family: 'Playfair Display'; font-size: clamp(1rem,3vw,1.5rem); color: var(--forest); letter-spacing: 0.5em; opacity: 0; animation: fadeUp 1s 1.4s forwards; margin-bottom: 2rem; font-weight: 700; }
+.hero-quote { font-style: italic; font-size: clamp(1rem,2.5vw,1.35rem); color: var(--parchment); max-width: 500px; margin: 0 auto; border-left: 3px solid var(--crimson); padding-left: 1.5rem; text-align: left; line-height: 1.7; opacity: 0; animation: fadeUp 1s 1.8s forwards; }
+.scroll-cue { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; color: var(--ash); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0; animation: fadeUp 1s 2.3s forwards; }
+.scroll-line { width: 1px; height: 42px; background: linear-gradient(to bottom, var(--crimson), transparent); animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+@keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+
+/* SHARED */
+.section-wrap { padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; }
+.full-wrap { width: 100%; }
+.sec-label { font-size: 0.7rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--revolution); margin-bottom: 0.8rem; }
+.sec-title { font-family: 'Playfair Display'; font-size: clamp(2rem,5vw,3.5rem); font-weight: 700; color: var(--white); margin-bottom: 0.5rem; }
+.sec-divider { width: 50px; height: 3px; background: linear-gradient(to right, var(--crimson), var(--forest)); margin: 1.2rem 0 2.5rem; }
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* PROTEST SCENE */
+#protest { background: linear-gradient(to bottom, var(--night), #080510); padding: 0; overflow: hidden; }
+.protest-scene { width: 100%; height: 420px; position: relative; background: linear-gradient(to bottom, #1a0808 0%, #0f1205 60%, #050303 100%); overflow: hidden; }
+.ps-sky {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 20% 30%, rgba(139,0,0,0.5) 0%, transparent 40%),
+              radial-gradient(ellipse at 80% 20%, rgba(45,80,22,0.4) 0%, transparent 40%),
+              linear-gradient(to bottom, #1a0505, #0f1205 70%, #050303);
+}
+.ps-crowd { position: absolute; bottom: 0; left: 0; right: 0; display: flex; align-items: flex-end; gap: 0; overflow: hidden; }
+.ps-figure { position: relative; flex-shrink: 0; animation: crowdSway 2.5s ease-in-out infinite alternate; }
+.ps-figure:nth-child(2n) { animation-delay: -1.25s; }
+.ps-figure:nth-child(3n) { animation-delay: -0.8s; }
+.ps-figure:nth-child(4n) { animation-delay: -1.8s; }
+@keyframes crowdSway { 0%{transform:translateY(0) rotate(-0.5deg)} 100%{transform:translateY(-6px) rotate(0.5deg)} }
+.ps-big-banner {
+  position: absolute; top: 30px; left: 50%; transform: translateX(-50%);
+  width: 330px; height: 95px; background: var(--crimson);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-family: 'Noto Sans Bengali'; color: white; text-align: center; z-index: 10;
+  animation: bigWave 3s ease-in-out infinite alternate; box-shadow: 0 5px 30px rgba(139,0,0,0.6);
+}
+.ps-big-banner .main-txt { font-size: 1.55rem; font-weight: 700; line-height: 1.2; }
+.ps-big-banner .sub-txt { font-size: 0.82rem; opacity: 0.9; margin-top: 0.3rem; }
+.ps-big-banner::before,.ps-big-banner::after { content:''; position:absolute; top:-38px; width:4px; height:42px; background:#3a1515; }
+.ps-big-banner::before { left:28px; } .ps-big-banner::after { right:28px; }
+@keyframes bigWave { 0%{transform:translateX(-50%) skewX(-1deg)} 100%{transform:translateX(-50%) skewX(1deg) scaleX(0.97)} }
+.ps-caption { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(10,10,13,0.95), transparent); padding: 1.5rem 2rem 1rem; font-family: 'Playfair Display'; font-style: italic; color: var(--parchment); font-size: 1rem; text-align: center; }
+
+/* MARTYRS WALL */
+#martyrs { background: linear-gradient(to bottom, var(--night), #0a0510); }
+.wall-bg { background: repeating-linear-gradient(90deg,transparent,transparent 79px,rgba(139,0,0,0.06) 80px), repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(45,80,22,0.06) 40px), linear-gradient(135deg,#110810,#0a0d08); border: 1px solid rgba(139,0,0,0.15); border-radius: 4px; padding: 2.5rem; margin-top: 1.5rem; }
+.wall-intro { font-style: italic; color: var(--ash); font-size: 1.05rem; line-height: 1.8; margin-bottom: 2rem; max-width: 700px; }
+.bricks { display: grid; grid-template-columns: repeat(auto-fit,minmax(190px,1fr)); gap: 1.2rem; }
+.brick { background: linear-gradient(135deg,#1a080c,#0f120a); border: 1px solid rgba(139,0,0,0.25); border-radius: 3px; padding: 1.5rem 1.2rem; cursor: pointer; text-align: center; transition: all 0.4s; position: relative; overflow: hidden; }
+.brick::before { content:''; position:absolute; inset:0; background:linear-gradient(135deg,var(--crimson),var(--forest)); opacity:0; transition:opacity 0.4s; }
+.brick:hover::before,.brick.active::before { opacity:0.12; }
+.brick:hover,.brick.active { border-color:var(--revolution); transform:translateY(-5px); box-shadow:0 10px 35px rgba(139,0,0,0.4); }
+.brick-bn { font-family:'Noto Sans Bengali'; font-size:1.15rem; color:var(--gold); margin-bottom:0.3rem; position:relative; }
+.brick-en { font-family:'Playfair Display'; font-size:0.88rem; color:var(--white); font-style:italic; position:relative; }
+.brick-fl { font-size:1.4rem; margin-bottom:0.6rem; display:block; animation:flW 2.5s ease-in-out infinite; }
+@keyframes flW { 0%,100%{transform:scale(1) rotate(-2deg)} 50%{transform:scale(1.15) rotate(2deg)} }
+.martyr-panel { margin-top:2rem; padding:2rem; background:linear-gradient(135deg,rgba(139,0,0,0.08),rgba(45,80,22,0.06),rgba(13,13,18,0.9)); border:1px solid rgba(139,0,0,0.3); border-radius:4px; display:none; animation:sIn 0.4s ease; }
+.martyr-panel.show { display:block; }
+@keyframes sIn { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+.mp-grid { display:grid; grid-template-columns:70px 1fr; gap:1.5rem; align-items:start; }
+.mp-icon { font-size:2.8rem; text-align:center; }
+.mp-name { font-family:'Playfair Display'; font-size:1.6rem; color:var(--white); margin-bottom:0.3rem; }
+.mp-badge { display:inline-block; background:var(--crimson); color:white; font-size:0.7rem; letter-spacing:0.1em; padding:0.2rem 0.8rem; border-radius:2px; margin-bottom:0.8rem; text-transform:uppercase; }
+.mp-story { color:var(--ash); line-height:1.8; font-style:italic; font-size:1rem; }
+.mp-quote { margin-top:1rem; padding:1rem 1.2rem; border-left:2px solid var(--gold); color:var(--cream); font-style:italic; font-size:1rem; }
+
+/* TIMELINE */
+#timeline { background:linear-gradient(to bottom,#0a0510,var(--charcoal)); overflow:hidden; }
+.tl-scroll { overflow-x:auto; cursor:grab; user-select:none; scrollbar-width:thin; scrollbar-color:var(--crimson) var(--dark); padding-bottom:1rem; }
+.tl-scroll:active { cursor:grabbing; }
+.tl-track { display:flex; width:max-content; padding:4rem 3rem 2rem; gap:0; position:relative; }
+.tl-track::before { content:''; position:absolute; top:50%; left:0; right:0; height:1px; background:linear-gradient(to right,transparent,var(--crimson) 5%,var(--gold) 50%,var(--forest) 95%,transparent); }
+.tl-item { width:240px; flex-shrink:0; position:relative; padding:0 1rem; }
+.tl-item:nth-child(odd) .tl-card { margin-bottom:65px; }
+.tl-item:nth-child(even) .tl-card { margin-top:65px; }
+.tl-dot { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:12px; height:12px; background:var(--crimson); border:2px solid var(--gold); border-radius:50%; z-index:2; transition:all 0.3s; }
+.tl-item:hover .tl-dot { width:18px; height:18px; box-shadow:0 0 18px var(--revolution); }
+.tl-card { background:linear-gradient(135deg,rgba(26,8,12,0.95),rgba(8,12,5,0.95)); border:1px solid rgba(196,30,58,0.2); border-radius:3px; padding:1.1rem; transition:all 0.3s; }
+.tl-card:hover { border-color:var(--gold); transform:translateY(-5px); box-shadow:0 10px 30px rgba(0,0,0,0.6); }
+.tl-year { font-family:'Playfair Display'; font-size:1.6rem; font-weight:900; color:var(--crimson); }
+.tl-date { font-size:0.7rem; letter-spacing:0.2em; color:var(--gold); text-transform:uppercase; margin:0.2rem 0 0.5rem; }
+.tl-title { font-family:'Playfair Display'; font-size:0.93rem; color:var(--white); margin-bottom:0.2rem; }
+.tl-bn { font-family:'Noto Sans Bengali'; font-size:0.8rem; color:var(--sage); margin-bottom:0.4rem; }
+.tl-desc { font-size:0.86rem; color:var(--ash); line-height:1.6; font-style:italic; }
+.tl-emoji { font-size:1.3rem; margin-bottom:0.3rem; display:block; }
+
+/* SHAHEED MINAR */
+#minar { background:linear-gradient(to bottom,var(--charcoal),#080510); padding:5rem 2rem; }
+.minar-wrap { max-width:850px; margin:0 auto; text-align:center; }
+.minar-scene { position:relative; height:500px; margin:3rem auto 1rem; display:flex; align-items:flex-end; justify-content:center; overflow:visible; }
+.minar-svg { position:absolute; bottom:0; left:50%; transform:translateX(-50%); z-index:5; filter:drop-shadow(0 0 20px rgba(196,30,58,0.25)); }
+.flower-base { position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:320px; height:85px; background:linear-gradient(to top,rgba(45,80,22,0.35),transparent); border-radius:4px; z-index:10; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:center; gap:2px; padding:5px; }
+.flower-tray { display:flex; gap:1.2rem; justify-content:center; margin-top:2rem; z-index:20; flex-wrap:wrap; }
+.flower-item { font-size:1.7rem; cursor:grab; user-select:none; filter:drop-shadow(0 2px 4px rgba(0,0,0,0.5)); transition:transform 0.2s; animation:fFloat 3s ease-in-out infinite alternate; }
+.flower-item:hover { transform:scale(1.3); }
+.flower-item.dragging { opacity:0.4; transform:scale(0.9); }
+/* flying flower animation */
+.flower-flying {
+  position:fixed; pointer-events:none; z-index:9999;
+  font-size:2rem; transition:none;
+  animation:none;
+}
+@keyframes throwArc {
+  0%   { transform:translate(0,0) scale(1) rotate(0deg); opacity:1; }
+  60%  { transform:translate(var(--tx),var(--ty)) scale(1.4) rotate(200deg); opacity:1; }
+  100% { transform:translate(var(--tx2),var(--ty2)) scale(0.6) rotate(360deg); opacity:0; }
+}
+/* emotional Bengali popup */
+.tribute-popup {
+  position:fixed; inset:0; z-index:10000;
+  display:flex; align-items:center; justify-content:center;
+  background:rgba(5,0,5,0.82);
+  opacity:0; pointer-events:none;
+  transition:opacity 0.6s ease;
+}
+.tribute-popup.show { opacity:1; pointer-events:all; }
+.tribute-box {
+  max-width:520px; padding:3rem 2.5rem; text-align:center;
+  background:linear-gradient(135deg,rgba(30,5,10,0.98),rgba(5,15,5,0.98));
+  border:1px solid rgba(196,30,58,0.5); border-radius:4px;
+  position:relative;
+  box-shadow:0 0 80px rgba(139,0,0,0.4);
+  animation:tbIn 0.7s cubic-bezier(0.34,1.56,0.64,1) forwards;
+}
+@keyframes tbIn {
+  from { transform:scale(0.7) translateY(40px); opacity:0; }
+  to   { transform:scale(1) translateY(0);     opacity:1; }
+}
+.tribute-flower { font-size:3rem; margin-bottom:1rem; display:block; animation:fFloat 2s ease-in-out infinite alternate; }
+.tribute-bn {
+  font-family:'Noto Serif Bengali',serif; font-size:clamp(1.3rem,3.5vw,1.9rem);
+  font-weight:700; color:var(--gold); line-height:1.6; margin-bottom:1rem;
+}
+.tribute-en { font-family:'Playfair Display'; font-style:italic; color:var(--parchment); font-size:1rem; line-height:1.7; margin-bottom:1.8rem; opacity:0.8; }
+.tribute-close {
+  background:rgba(139,0,0,0.4); border:1px solid rgba(196,30,58,0.5);
+  color:var(--gold); padding:0.5rem 1.8rem; border-radius:2px;
+  font-family:'EB Garamond'; font-size:0.9rem; letter-spacing:0.1em;
+  cursor:pointer; text-transform:uppercase; transition:all 0.3s;
+}
+.tribute-close:hover { background:rgba(139,0,0,0.7); }
+.flower-item:nth-child(2){animation-delay:-1s} .flower-item:nth-child(3){animation-delay:-2s} .flower-item:nth-child(4){animation-delay:-0.5s} .flower-item:nth-child(5){animation-delay:-1.5s}
+@keyframes fFloat { 0%{transform:translateY(0)} 100%{transform:translateY(-6px)} }
+.dropped-flower { font-size:1.25rem; animation:dIn 0.4s ease; display:inline-block; }
+@keyframes dIn { 0%{transform:scale(0) rotate(0deg);opacity:0} 60%{transform:scale(1.2) rotate(20deg)} 100%{transform:scale(1) rotate(5deg);opacity:1} }
+.minar-instr { font-style:italic; color:var(--ash); font-size:0.88rem; margin-top:3.5rem; }
+.flower-cnt { font-family:'Playfair Display'; font-style:italic; color:var(--sage); font-size:0.95rem; margin-top:0.5rem; }
+
+/* FLAMES */
+#flames { background:linear-gradient(to bottom,#080510,var(--night)); padding:5rem 2rem; text-align:center; }
+.flames-inner { max-width:900px; margin:0 auto; }
+.flames-desc { font-style:italic; color:var(--ash); font-size:1.05rem; max-width:540px; margin:0 auto 3rem; line-height:1.8; }
+.candles-row { display:flex; justify-content:center; flex-wrap:wrap; gap:2.5rem; }
+.candle-wrap { display:flex; flex-direction:column; align-items:center; gap:0.8rem; cursor:pointer; }
+.candle { position:relative; width:50px; }
+.c-glow { position:absolute; bottom:65px; left:50%; transform:translateX(-50%); width:90px; height:90px; background:radial-gradient(circle,rgba(200,151,58,0.35),transparent 70%); border-radius:50%; opacity:0; transition:opacity 0.5s; pointer-events:none; }
+.c-glow.lit { opacity:1; }
+.c-fbox { height:58px; width:38px; margin:0 auto -3px; display:flex; align-items:flex-end; justify-content:center; }
+.c-flame { position:relative; width:18px; height:48px; opacity:0; transition:opacity 0.5s; }
+.c-flame.lit { opacity:1; }
+.c-outer { position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:18px; height:42px; background:linear-gradient(to top,var(--revolution),var(--gold),rgba(255,230,120,0.8),transparent); border-radius:50% 50% 30% 30%; animation:cFl 0.8s ease-in-out infinite alternate; filter:blur(1px); }
+.c-inner { position:absolute; bottom:3px; left:50%; transform:translateX(-50%); width:10px; height:26px; background:linear-gradient(to top,rgba(255,255,180,0.9),rgba(255,200,80,0.5),transparent); border-radius:50% 50% 30% 30%; animation:cFl 0.6s ease-in-out infinite alternate-reverse; }
+@keyframes cFl { 0%{transform:translateX(-50%) scaleX(1) rotate(-2deg)} 100%{transform:translateX(-50%) scaleX(0.84) scaleY(1.1) rotate(2deg)} }
+.c-wick { width:2px; height:10px; background:#3a2010; margin:0 auto; position:relative; top:1px; }
+.c-body { width:22px; height:72px; margin:0 auto; background:linear-gradient(135deg,#e5ddd0,#c5bdb0); border-radius:3px 3px 1px 1px; box-shadow:inset -3px 0 6px rgba(0,0,0,0.2); position:relative; }
+.c-body::after { content:''; position:absolute; bottom:0; left:0; right:0; height:14px; background:linear-gradient(to top,rgba(139,0,0,0.3),transparent); border-radius:0 0 1px 1px; }
+.c-name { font-family:'Playfair Display'; font-size:0.8rem; font-style:italic; color:var(--ash); text-align:center; max-width:88px; line-height:1.4; transition:color 0.3s; }
+.c-bn { font-family:'Noto Sans Bengali'; font-size:0.76rem; color:var(--gold); display:block; }
+.candle-wrap:hover .c-name,.candle-wrap.lit .c-name { color:var(--gold); }
+.c-tribute { font-size:0.7rem; color:var(--crimson); font-style:italic; max-width:88px; text-align:center; height:0; overflow:hidden; opacity:0; transition:all 0.4s; }
+.candle-wrap.lit .c-tribute { height:auto; opacity:1; }
+.flames-ctr { margin-top:3rem; font-family:'Playfair Display'; font-style:italic; color:var(--ash); font-size:1rem; }
+.flames-ctr b { color:var(--gold); font-size:1.4rem; }
+
+/* AI STUDIO */
+#ai-studio { background:linear-gradient(to bottom,var(--night),#050810); padding:5rem 2rem; }
+.ai-inner { max-width:880px; margin:0 auto; }
+.ai-tabs { display:flex; gap:0; margin-bottom:2rem; flex-wrap:wrap; }
+.ai-tab { flex:1; min-width:140px; padding:0.75rem 0.8rem; text-align:center; background:rgba(26,8,12,0.6); border:1px solid rgba(139,0,0,0.2); color:var(--ash); font-family:'EB Garamond'; font-size:0.88rem; cursor:pointer; transition:all 0.3s; letter-spacing:0.04em; }
+.ai-tab:first-child { border-radius:3px 0 0 3px; }
+.ai-tab:last-child { border-radius:0 3px 3px 0; }
+.ai-tab:hover { background:rgba(139,0,0,0.2); color:var(--white); }
+.ai-tab.active { background:linear-gradient(135deg,rgba(139,0,0,0.5),rgba(45,80,22,0.3)); border-color:var(--crimson); color:var(--white); }
+.ai-panel { display:none; animation:fIn 0.4s ease; }
+.ai-panel.active { display:block; }
+@keyframes fIn { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+.ai-pinner { background:linear-gradient(135deg,rgba(20,8,12,0.9),rgba(8,12,5,0.9)); border:1px solid rgba(139,0,0,0.25); border-radius:3px; padding:2rem; }
+.ai-desc { font-style:italic; color:var(--ash); font-size:1rem; line-height:1.7; margin-bottom:1.5rem; }
+.ai-input,.ai-select,.ai-textarea { width:100%; background:rgba(10,10,15,0.8); border:1px solid rgba(139,0,0,0.3); border-radius:2px; color:var(--white); font-family:'EB Garamond'; font-size:1rem; padding:0.8rem 1rem; outline:none; transition:border-color 0.3s; margin-bottom:1rem; }
+.ai-input:focus,.ai-select:focus,.ai-textarea:focus { border-color:var(--gold); }
+.ai-textarea { height:75px; resize:vertical; }
+.ai-select { appearance:none; cursor:pointer; }
+.ai-select option { background:#1a0810; }
+.ai-btn { background:linear-gradient(135deg,var(--crimson),#6b1111); color:var(--white); border:none; padding:0.75rem 1.8rem; font-family:'EB Garamond'; font-size:1rem; letter-spacing:0.1em; cursor:pointer; border-radius:2px; transition:all 0.3s; text-transform:uppercase; }
+.ai-btn:hover { background:linear-gradient(135deg,var(--revolution),var(--crimson)); transform:translateY(-2px); box-shadow:0 4px 18px rgba(139,0,0,0.5); }
+.ai-btn:disabled { opacity:0.5; cursor:not-allowed; transform:none; }
+.ai-result { margin-top:1.5rem; padding:1.5rem; background:rgba(5,5,10,0.8); border:1px solid rgba(212,168,71,0.2); border-radius:3px; min-height:80px; font-style:italic; color:var(--parchment); line-height:1.8; font-size:1rem; display:none; animation:fIn 0.5s ease; white-space:pre-wrap; }
+.ai-result.show { display:block; }
+.ai-loading { color:var(--gold); font-style:italic; }
+.chat-box { height:260px; overflow-y:auto; padding:1rem; background:rgba(5,5,10,0.8); border:1px solid rgba(139,0,0,0.2); border-radius:3px; margin-bottom:1rem; scrollbar-width:thin; scrollbar-color:var(--crimson) var(--dark); }
+.chat-msg { margin-bottom:1rem; }
+.chat-msg.user { text-align:right; }
+.chat-bubble { display:inline-block; padding:0.6rem 1rem; border-radius:3px; font-size:0.92rem; line-height:1.6; max-width:85%; }
+.chat-msg.user .chat-bubble { background:rgba(139,0,0,0.3); color:var(--cream); }
+.chat-msg.ai .chat-bubble { background:rgba(45,80,22,0.25); color:var(--parchment); font-style:italic; border-left:2px solid var(--forest); }
+.chat-msg.ai .chat-nm { font-size:0.7rem; letter-spacing:0.1em; color:var(--sage); text-transform:uppercase; margin-bottom:0.3rem; }
+.chat-row { display:flex; gap:0.5rem; }
+.chat-inp { flex:1; background:rgba(10,10,15,0.8); border:1px solid rgba(139,0,0,0.3); border-radius:2px; color:var(--white); font-family:'EB Garamond'; font-size:1rem; padding:0.65rem 1rem; outline:none; }
+.chat-send { background:var(--crimson); color:white; border:none; padding:0.65rem 1.1rem; border-radius:2px; cursor:pointer; font-size:1.1rem; transition:background 0.2s; }
+.chat-send:hover { background:var(--revolution); }
+.chat-suggestion {
+  display:inline-block; margin:0.3rem 0.3rem 0 0;
+  padding:0.35rem 0.9rem; border-radius:20px;
+  background:rgba(139,0,0,0.2); border:1px solid rgba(196,30,58,0.35);
+  color:var(--cream); font-size:0.82rem; cursor:pointer;
+  font-family:'EB Garamond'; font-style:italic;
+  transition:all 0.2s;
+}
+.chat-suggestion:hover { background:rgba(139,0,0,0.45); border-color:var(--gold); color:var(--gold); }
+
+/* SPEAK */
+#speak { background:linear-gradient(to bottom,#050810,var(--dark)); padding:5rem 2rem; }
+.speak-inner { max-width:680px; margin:0 auto; text-align:center; }
+.speak-inp { width:100%; background:transparent; border:none; border-bottom:1px solid rgba(196,30,58,0.4); color:var(--white); font-family:'EB Garamond'; font-size:1.25rem; padding:0.8rem 0.5rem; text-align:center; outline:none; transition:border-color 0.3s; margin-bottom:1.5rem; }
+.speak-inp::placeholder { color:var(--ash); }
+.speak-inp:focus { border-bottom-color:var(--gold); }
+.speak-btn { background:linear-gradient(135deg,var(--crimson),#6b1111); color:white; border:none; padding:0.85rem 2.2rem; font-family:'EB Garamond'; font-size:1rem; letter-spacing:0.1em; cursor:pointer; border-radius:2px; transition:all 0.3s; text-transform:uppercase; }
+.speak-btn:hover { transform:translateY(-2px); box-shadow:0 4px 20px rgba(139,0,0,0.5); }
+.calli { margin-top:2.5rem; min-height:175px; background:linear-gradient(135deg,rgba(26,8,12,0.6),rgba(8,12,5,0.6)); border:1px solid rgba(196,30,58,0.2); border-radius:4px; padding:2rem; position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.calli::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at center,rgba(200,151,58,0.06),transparent 70%); }
+.calli-hint { font-size:0.7rem; letter-spacing:0.3em; color:var(--ash); text-transform:uppercase; margin-bottom:1rem; }
+.calli-text { font-family:'Noto Sans Bengali'; font-size:clamp(2rem,6vw,3.8rem); color:var(--gold); opacity:0; transform:scale(0.9); transition:all 0.6s ease; line-height:1.4; position:relative; }
+.calli-text.show { opacity:1; transform:scale(1); }
+.calli-meaning { font-style:italic; color:var(--sage); font-size:0.92rem; margin-top:0.7rem; opacity:0; transition:opacity 0.6s 0.3s; }
+.calli-meaning.show { opacity:1; }
+.calli-sub { font-family:'Playfair Display'; font-style:italic; color:var(--ash); font-size:0.88rem; margin-top:0.4rem; opacity:0; transition:opacity 0.6s 0.5s; }
+.calli-sub.show { opacity:1; }
+
+/* MESSAGE WALL */
+#messages { background:linear-gradient(to bottom,var(--dark),var(--night)); padding:5rem 2rem; }
+.msg-inner { max-width:1100px; margin:0 auto; }
+.msg-form { display:flex; gap:0.7rem; margin-bottom:2.5rem; flex-wrap:wrap; }
+.msg-inp { flex:1; min-width:230px; background:rgba(10,10,15,0.8); border:1px solid rgba(139,0,0,0.3); border-radius:2px; color:var(--white); font-family:'EB Garamond'; font-size:1rem; padding:0.75rem 1rem; outline:none; transition:border-color 0.3s; }
+.msg-inp:focus { border-color:var(--gold); }
+.msg-btn { background:linear-gradient(135deg,var(--forest),#1a3010); color:white; border:none; padding:0.75rem 1.6rem; font-family:'EB Garamond'; font-size:1rem; letter-spacing:0.04em; cursor:pointer; border-radius:2px; transition:all 0.3s; }
+.msg-btn:hover { background:linear-gradient(135deg,var(--olive),var(--forest)); transform:translateY(-2px); }
+.msg-wall { display:grid; grid-template-columns:repeat(auto-fill,minmax(195px,1fr)); gap:1.1rem; min-height:180px; }
+.msg-note { padding:1.1rem; border-radius:2px; position:relative; font-family:'EB Garamond'; font-size:0.93rem; line-height:1.6; font-style:italic; color:#1a0a0a; transform:rotate(var(--rot)); transition:transform 0.3s; box-shadow:3px 4px 15px rgba(0,0,0,0.5); animation:nIn 0.4s ease; }
+.msg-note:hover { transform:rotate(0deg) scale(1.03); z-index:10; }
+@keyframes nIn { from{opacity:0;transform:scale(0.7) rotate(var(--rot))} to{opacity:1;transform:scale(1) rotate(var(--rot))} }
+.msg-note-nm { font-size:0.75rem; font-weight:600; margin-bottom:0.4rem; opacity:0.7; }
+.msg-empty { color:var(--ash); font-style:italic; font-size:1rem; grid-column:1/-1; text-align:center; padding:3rem; }
+
+footer { padding:3rem 2rem; text-align:center; border-top:1px solid rgba(139,0,0,0.2); background:var(--night); }
+.footer-bn { font-family:'Noto Sans Bengali'; font-size:1.25rem; color:var(--gold); margin-bottom:0.5rem; }
+.footer-en { font-style:italic; color:var(--ash); font-size:0.92rem; }
+.footer-mt { margin-top:1.5rem; font-size:0.7rem; letter-spacing:0.25em; color:rgba(107,107,126,0.4); text-transform:uppercase; }
+::-webkit-scrollbar { width:4px; height:4px; }
+::-webkit-scrollbar-track { background:var(--dark); }
+::-webkit-scrollbar-thumb { background:var(--crimson); border-radius:2px; }
+@media(max-width:768px) {
+  nav { padding:0.8rem 1rem; } .nav-links { display:none; }
+  .mp-grid { grid-template-columns:1fr; } .mp-icon { display:none; }
+  .ai-tabs { flex-direction:column; }
+  .ai-tab { border-radius:3px !important; margin-bottom:2px; }
+  .ps-big-banner { width:200px; } .ps-big-banner .main-txt { font-size:1.1rem; }
+}
+.speak-chip {
+  display:inline-block;padding:0.35rem 1rem;border-radius:20px;
+  border:1px solid rgba(196,30,58,0.35);color:var(--cream);
+  font-family:'EB Garamond',serif;font-size:0.88rem;font-style:italic;
+  cursor:pointer;transition:all 0.2s;background:rgba(139,0,0,0.12);
+}
+.speak-chip:hover { background:rgba(196,30,58,0.35);border-color:var(--gold);color:var(--gold); }
+</style>
+</head>
+<body>
+
+<nav>
+  <!-- ── CHANGED: Bengali title in nav ── -->
+  <div class="nav-brand">
+    <span class="nav-brand-bn">রক্তে লেখা শেষ কথা</span>
+    <span class="nav-brand-en">The Last Words · ১৯৫২</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#protest">The March</a></li>
+    <li><a href="#martyrs">Martyrs</a></li>
+    <li><a href="#timeline">Timeline</a></li>
+    <li><a href="#minar">Minar</a></li>
+    <li><a href="#ai-studio">AI Memorial</a></li>
+    <li><a href="#messages">Tributes</a></li>
+  </ul>
+  <button id="soundBtn" onclick="toggleSound()">🔇 Sound</button>
+</nav>
+
+<div class="dyk-card" id="dykCard">
+  <button class="dyk-close" onclick="closeDyk()">✕</button>
+  <div class="dyk-label">✦ Did You Know?</div>
+  <div class="dyk-text" id="dykText"></div>
+</div>
+
+<!-- HERO -->
+<div id="hero">
+  <div class="sky"></div>
+  <div class="letters-rain" id="lettersRain"></div>
+  <div class="march-layer">
+    <div class="march-ground"></div>
+    <div class="silhouette-group" id="sg1"></div>
+    <div class="silhouette-group silhouette-group2" id="sg2"></div>
+  </div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">একুশে ফেব্রুয়ারি</span>
+
+    <!-- ── CHANGED: Bengali hero title replacing "The LastWords" ── -->
+    <div class="hero-title-wrap">
+      <span class="hero-title-line1">রক্তে লেখা</span>
+      <span class="hero-title-line2">শেষ কথা</span>
+      <span class="hero-title-sub">The Last Words Written in Blood · 1952</span>
+    </div>
+
+    <div class="hero-year">১ ৯ ৫ ২</div>
+    <blockquote class="hero-quote">২১শে ফেব্রুয়ারি, ১৯৫২ — যে ভাষায় মা ডেকেছিলেন, সেই ভাষার সম্মান রক্ষায় ঢাকার রাজপথে জীবন বাজি রেখেছিল এই দেশের সন্তানেরা।</blockquote>
+  </div>
+  <div class="scroll-cue"><span>Enter the memory</span><div class="scroll-line"></div></div>
+</div>
+
+<!-- PROTEST SCENE -->
+<div id="protest" class="full-wrap">
+  <div class="protest-scene">
+    <div class="ps-sky"></div>
+    <div class="ps-big-banner">
+      <div class="main-txt">রাষ্ট্রভাষা বাংলা চাই</div>
+      <div class="sub-txt">আমাদের দাবি মানতে হবে</div>
+    </div>
+    <div class="ps-crowd" id="psCrowd"></div>
+    <div class="ps-caption">February 21, 1952 — Students march through Dhaka demanding Bengali as the state language</div>
+  </div>
+</div>
+
+<!-- MARTYRS WALL -->
+<div id="martyrs" class="full-wrap">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="sec-label">The Fallen</div>
+      <h2 class="sec-title">The Martyrs' Wall</h2>
+      <div class="sec-divider"></div>
+    </div>
+    <div class="wall-bg reveal">
+      <p class="wall-intro">Each brick holds a life. On February 21st, 1952, young men stood up for the right to speak Bengali — and were shot. Click a name to remember who they really were.</p>
+      <div class="bricks" id="bricksGrid"></div>
+      <div class="martyr-panel" id="martyrPanel">
+        <div class="mp-grid">
+          <div class="mp-icon" id="mpIcon">🕯️</div>
+          <div>
+            <div class="mp-name" id="mpName"></div>
+            <span class="mp-badge" id="mpAge"></span>
+            <p class="mp-story" id="mpStory"></p>
+            <blockquote class="mp-quote" id="mpQuote"></blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<div id="timeline" class="full-wrap" style="padding:5rem 0 3rem">
+  <div style="padding:0 2rem;max-width:1200px;margin:0 auto" class="reveal">
+    <div class="sec-label">ইতিহাসের পাতা</div>
+    <h2 class="sec-title">যা সত্যিই ঘটেছিল</h2>
+    <div class="sec-divider"></div>
+    <p style="color:var(--ash);font-style:italic;margin-bottom:0.5rem;font-size:0.95rem">← ইতিহাসের পথ ধরে টেনে এগিয়ে যান →</p>
+  </div>
+  <div class="tl-scroll" id="tlScroll">
+    <div class="tl-track" id="tlTrack"></div>
+  </div>
+</div>
+
+<!-- SHAHEED MINAR -->
+<div id="minar" class="full-wrap">
+  <div class="minar-wrap">
+    <div class="reveal">
+      <div class="sec-label">Offer Your Tribute</div>
+      <h2 class="sec-title">The Shaheed Minar</h2>
+      <div class="sec-divider" style="margin-left:auto;margin-right:auto"></div>
+      <p style="color:var(--ash);font-style:italic;font-size:0.95rem;max-width:480px;margin:0 auto;line-height:1.7">The Shaheed Minar was built in memory of the language martyrs. Click or drag a flower to place it at the base as your offering.</p>
+    </div>
+    <div class="minar-scene reveal">
+      <!--
+        Real Shaheed Minar: 5 white rectangular pillars arranged in a fan/arc,
+        with a large red circle (Bangladesh flag sun) mounted on the central tall pillar.
+        Base is a stepped red-brick platform.
+      -->
+      <svg class="minar-svg" width="500" height="420" viewBox="0 0 500 420">
+        <defs>
+          <linearGradient id="wGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#cccccc"/>
+            <stop offset="30%" stop-color="#f5f5f5"/>
+            <stop offset="70%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#d0d0d0"/>
+          </linearGradient>
+          <linearGradient id="baseTop" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c8a898"/>
+            <stop offset="100%" stop-color="#7a3a2a"/>
+          </linearGradient>
+          <linearGradient id="baseMid" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#b09080"/>
+            <stop offset="100%" stop-color="#8B4030"/>
+          </linearGradient>
+          <filter id="ds" x="-10%" y="-10%" width="120%" height="130%">
+            <feDropShadow dx="2" dy="6" stdDeviation="6" flood-color="rgba(0,0,0,0.5)"/>
+          </filter>
+          <filter id="cglw">
+            <feGaussianBlur stdDeviation="8" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+
+        <!-- ===== RED CIRCLE — behind everything, centered on main pillar ===== -->
+        <!-- soft red glow halo -->
+        <circle cx="250" cy="185" r="95" fill="rgba(180,10,30,0.18)" filter="url(#cglw)"/>
+        <!-- main red disc -->
+        <circle cx="250" cy="185" r="84" fill="#C41E3A" filter="url(#ds)"/>
+        <!-- subtle sheen -->
+        <ellipse cx="228" cy="162" rx="32" ry="22" fill="rgba(255,100,100,0.10)"/>
+
+        <!-- ===== BROWN ANCHOR BAR — under all pillar feet ===== -->
+        <rect x="30" y="352" width="440" height="8" fill="#6b3318" rx="2"/>
+        <rect x="30" y="358" width="440" height="3" fill="#3d1a08" rx="1"/>
+
+        <!-- ===== STEPPED BASE PLATFORM (brick red) ===== -->
+        <!-- top step -->
+        <rect x="40" y="356" width="420" height="16" fill="url(#baseTop)" rx="2"/>
+        <!-- white inlay stripe -->
+        <rect x="40" y="363" width="420" height="3" fill="rgba(255,255,255,0.25)"/>
+        <!-- mid step -->
+        <rect x="25" y="370" width="450" height="18" fill="url(#baseMid)" rx="2"/>
+        <!-- bottom step -->
+        <rect x="10" y="386" width="480" height="16" fill="#6a2a1a" rx="2"/>
+        <!-- white stripe on bottom step -->
+        <rect x="10" y="394" width="480" height="3" fill="rgba(255,255,255,0.2)"/>
+
+        <!-- ===== PILLAR 1 — far left, shortest, angled ~20° outward ===== -->
+        <g transform="rotate(-20, 72, 357)" filter="url(#ds)">
+          <!-- outer left edge -->
+          <rect x="52" y="245" width="10" height="112" fill="url(#wGrad)" rx="1"/>
+          <!-- outer right edge -->
+          <rect x="86" y="245" width="10" height="112" fill="url(#wGrad)" rx="1"/>
+          <!-- top bar -->
+          <rect x="48" y="237" width="52" height="11" fill="url(#wGrad)" rx="1"/>
+          <!-- top cap -->
+          <rect x="50" y="228" width="48" height="11" fill="url(#wGrad)" rx="2"/>
+        </g>
+
+        <!-- ===== PILLAR 2 — left, medium, angled ~10° outward ===== -->
+        <g transform="rotate(-10, 148, 357)" filter="url(#ds)">
+          <rect x="126" y="185" width="12" height="172" fill="url(#wGrad)" rx="1"/>
+          <rect x="162" y="185" width="12" height="172" fill="url(#wGrad)" rx="1"/>
+          <rect x="122" y="174" width="56" height="13" fill="url(#wGrad)" rx="1"/>
+          <rect x="125" y="163" width="50" height="13" fill="url(#wGrad)" rx="2"/>
+        </g>
+
+        <!-- ===== PILLAR 3 — CENTRE, tallest, slightly open/fanned at top ===== -->
+        <g filter="url(#ds)">
+          <!-- left column -->
+          <rect x="222" y="82" width="14" height="275" fill="url(#wGrad)" rx="2"/>
+          <!-- right column -->
+          <rect x="264" y="82" width="14" height="275" fill="url(#wGrad)" rx="2"/>
+          <!-- top bar -->
+          <rect x="214" y="68" width="72" height="17" fill="url(#wGrad)" rx="2"/>
+          <!-- top cap tapered -->
+          <rect x="218" y="52" width="64" height="18" fill="url(#wGrad)" rx="2"/>
+          <!-- very top -->
+          <rect x="224" y="40" width="52" height="14" fill="url(#wGrad)" rx="2"/>
+        </g>
+
+        <!-- ===== PILLAR 4 — right, medium, angled ~10° outward ===== -->
+        <g transform="rotate(10, 352, 357)" filter="url(#ds)">
+          <rect x="326" y="185" width="12" height="172" fill="url(#wGrad)" rx="1"/>
+          <rect x="362" y="185" width="12" height="172" fill="url(#wGrad)" rx="1"/>
+          <rect x="322" y="174" width="56" height="13" fill="url(#wGrad)" rx="1"/>
+          <rect x="325" y="163" width="50" height="13" fill="url(#wGrad)" rx="2"/>
+        </g>
+
+        <!-- ===== PILLAR 5 — far right, shortest, angled ~20° outward ===== -->
+        <g transform="rotate(20, 428, 357)" filter="url(#ds)">
+          <rect x="404" y="245" width="10" height="112" fill="url(#wGrad)" rx="1"/>
+          <rect x="438" y="245" width="10" height="112" fill="url(#wGrad)" rx="1"/>
+          <rect x="400" y="237" width="52" height="11" fill="url(#wGrad)" rx="1"/>
+          <rect x="402" y="228" width="48" height="11" fill="url(#wGrad)" rx="2"/>
+        </g>
+
+        <!-- ===== BROWN BORDER BELOW BASE ===== -->
+        <rect x="10" y="402" width="480" height="7" fill="#5a2a10" rx="1"/>
+        <rect x="10" y="407" width="480" height="3" fill="#3a1a08" rx="1"/>
+
+        <!-- ===== GROUND SHADOW ===== -->
+        <ellipse cx="250" cy="414" rx="220" ry="7" fill="rgba(0,0,0,0.3)"/>
+      </svg>
+      <div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:420px;height:20px;background:radial-gradient(ellipse,rgba(139,0,0,0.2),transparent);border-radius:50%"></div>
+      <div class="flower-base" id="flowerBase"></div>
+    </div>
+    <div class="flower-tray" id="flowerTray">
+      <div class="flower-item" data-flower="🌸" onclick="clickFlower('🌸',this)">🌸</div>
+      <div class="flower-item" data-flower="🌹" onclick="clickFlower('🌹',this)">🌹</div>
+      <div class="flower-item" data-flower="🌺" onclick="clickFlower('🌺',this)">🌺</div>
+      <div class="flower-item" data-flower="🌼" onclick="clickFlower('🌼',this)">🌼</div>
+      <div class="flower-item" data-flower="💐" onclick="clickFlower('💐',this)">💐</div>
+    </div>
+    <p class="minar-instr">Click or drag flowers onto the monument as your tribute</p>
+    <div class="flower-cnt" id="flowerCnt">0 offerings left at the Minar</div>
+  </div>
+</div>
+
+<!-- FLAMES -->
+<div id="flames" class="full-wrap">
+  <div class="flames-inner">
+    <div class="reveal">
+      <div class="sec-label">In Memoriam</div>
+      <h2 class="sec-title">Light a Flame</h2>
+      <div class="sec-divider" style="margin-left:auto;margin-right:auto"></div>
+    </div>
+    <p class="flames-desc reveal">Five men. Five flames. Click each candle to light it in their memory.</p>
+    <div class="candles-row reveal" id="candlesRow"></div>
+    <div class="flames-ctr reveal" id="flamesCtr"><b id="litCount">0</b> of 5 flames lit</div>
+  </div>
+</div>
+
+<!-- AI MEMORIAL STUDIO -->
+<div id="ai-studio" class="full-wrap">
+  <div class="ai-inner">
+    <div class="reveal">
+      <div class="sec-label">Powered by AI</div>
+      <h2 class="sec-title">AI Memorial Studio</h2>
+      <div class="sec-divider"></div>
+      <p style="color:var(--ash);font-style:italic;font-size:1rem;max-width:580px;line-height:1.7;margin-bottom:2rem">Four ways to connect with history through AI — each one personal, each one meaningful.</p>
+    </div>
+    <div class="ai-tabs reveal">
+      <div class="ai-tab active" onclick="switchTab('letter')">✉ Their Voice</div>
+      <div class="ai-tab" onclick="switchTab('translate')">বাংলা Translate</div>
+      <div class="ai-tab" onclick="switchTab('poem')">✦ Your Poem</div>
+      <div class="ai-tab" onclick="switchTab('guide')">❓ Ask History</div>
+    </div>
+    <div class="ai-panel active" id="tab-letter">
+      <div class="ai-pinner reveal">
+        <p class="ai-desc">Choose a martyr. AI will write a short personal letter in their voice — based on their real story and the events of February 21, 1952.</p>
+        <select class="ai-select" id="martyrSel">
+          <option value="">— Choose a martyr —</option>
+          <option value="Abul Barkat, a 22-year-old student of political science at Dhaka University, shot in the chest on February 21 1952 while protesting for Bengali language rights">Abul Barkat — আবুল বরকত (Age 22)</option>
+          <option value="Rafiquddin Ahmed, a 26-year-old printing press worker from Manikganj, joined the protest out of conviction and was shot near Dhaka Medical College gate on February 21 1952">Rafiquddin Ahmed — রফিকউদ্দিন আহমেদ (Age 26)</option>
+          <option value="Abul Jabbar, a 30-year-old laborer from Gafargaon who came to Dhaka only to visit his sick mother in hospital, was caught in the police firing on February 21 1952 — he was not even part of the protest">Abul Jabbar — আবদুল জব্বার (Age 30)</option>
+          <option value="Shafiur Rahman, a 24-year-old court clerk at Dhaka High Court, was walking near the procession when police opened fire on February 21 1952">Shafiur Rahman — শফিউর রহমান (Age 24)</option>
+        </select>
+        <button class="ai-btn" onclick="genLetter()">Write Their Letter</button>
+        <div class="ai-result" id="letterRes"></div>
+      </div>
+    </div>
+    <div class="ai-panel" id="tab-translate">
+      <div class="ai-pinner reveal">
+        <p class="ai-desc">Type any message in English. We will translate it into Bengali and explain its meaning in the context of the Language Movement.</p>
+        <input class="ai-input" id="transIn" placeholder="Type your message or tribute..." maxlength="150"/>
+        <button class="ai-btn" onclick="translateMsg()">Translate & Explain</button>
+        <div class="ai-result" id="transRes"></div>
+      </div>
+    </div>
+    <div class="ai-panel" id="tab-poem">
+      <div class="ai-pinner reveal">
+        <p class="ai-desc">Tell us your name and what language means to you. AI writes you a personal tribute poem in honor of the martyrs.</p>
+        <input class="ai-input" id="poemNm" placeholder="Your name..." maxlength="40"/>
+        <input class="ai-input" id="poemMn" placeholder="What does your language mean to you? (one sentence)" maxlength="120"/>
+        <button class="ai-btn" onclick="genPoem()">Generate My Poem</button>
+        <div class="ai-result" id="poemRes"></div>
+      </div>
+    </div>
+    <div class="ai-panel" id="tab-guide">
+      <div class="ai-pinner reveal">
+        <p class="ai-desc">Ask anything about the Language Movement, the martyrs, or February 21st. The AI responds as a knowledgeable, respectful guide.</p>
+        <div class="chat-box" id="chatBox">
+          <div class="chat-msg ai">
+            <div class="chat-nm">History Guide</div>
+            <div class="chat-bubble">Welcome. I am here to help you understand the Language Movement of 1952 — one of the most profound acts of cultural resistance in history. What would you like to know?</div>
+          </div>
+        </div>
+        <div class="chat-row">
+          <input class="chat-inp" id="chatIn" placeholder="Ask a question..." onkeypress="if(event.key==='Enter')sendChat()"/>
+          <button class="chat-send" onclick="sendChat()">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SPEAK -->
+<div id="speak" class="full-wrap">
+  <div class="section-wrap speak-inner">
+    <div class="reveal" style="text-align:center">
+      <div class="sec-label">Your Voice</div>
+      <h2 class="sec-title">Speak Their Language</h2>
+      <div class="sec-divider" style="margin:1.2rem auto 2rem"></div>
+      <p style="color:var(--ash);font-style:italic;font-size:1.05rem;max-width:460px;margin:0 auto 2rem;line-height:1.8">Type your name or a short message. See it in Bengali — the language people died to protect.</p>
+    </div>
+    <div class="reveal">
+      <input type="text" class="speak-inp" id="speakIn" placeholder="Type your name or message..." maxlength="30"/>
+      <div style="text-align:center"><button class="speak-btn" onclick="renderCalli()">✦ Write in Bengali ✦</button></div>
+      <div style="text-align:center;margin-top:1.2rem;">
+        <p style="font-size:0.78rem;letter-spacing:0.1em;color:var(--ash);margin-bottom:0.8rem;text-transform:uppercase;">Try these words</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.5rem;max-width:500px;margin:0 auto;">
+          <span class="speak-chip" onclick="tryWord(this)">Love</span>
+          <span class="speak-chip" onclick="tryWord(this)">Mother</span>
+          <span class="speak-chip" onclick="tryWord(this)">Freedom</span>
+          <span class="speak-chip" onclick="tryWord(this)">Hope</span>
+          <span class="speak-chip" onclick="tryWord(this)">Peace</span>
+          <span class="speak-chip" onclick="tryWord(this)">Courage</span>
+          <span class="speak-chip" onclick="tryWord(this)">Dream</span>
+          <span class="speak-chip" onclick="tryWord(this)">Heart</span>
+          <span class="speak-chip" onclick="tryWord(this)">Never Forget</span>
+          <span class="speak-chip" onclick="tryWord(this)">I Love You</span>
+          <span class="speak-chip" onclick="tryWord(this)">My Language</span>
+          <span class="speak-chip" onclick="tryWord(this)">Be Strong</span>
+        </div>
+      </div>
+      <div class="calli">
+        <div class="calli-hint">Your tribute in Bengali</div>
+        <div class="calli-text show" id="calliTxt">আমার ভাষা</div>
+        <div class="calli-meaning show" id="calliMn">My Language</div>
+        <div class="calli-sub show" id="calliSb">"Your words exist because of them."</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MESSAGE WALL -->
+<div id="messages" class="full-wrap">
+  <div class="section-wrap msg-inner">
+    <div class="reveal">
+      <div class="sec-label">Leave Your Mark</div>
+      <h2 class="sec-title">Wall of Tributes</h2>
+      <div class="sec-divider"></div>
+      <p style="color:var(--ash);font-style:italic;margin-bottom:2rem;font-size:1rem;line-height:1.7">Leave a message of tribute. Your words join those of everyone who has visited this memorial.</p>
+    </div>
+    <div class="reveal">
+      <div class="msg-form">
+        <input class="msg-inp" id="msgNm" placeholder="Your name..." maxlength="30"/>
+        <input class="msg-inp" id="msgTx" placeholder="Your tribute message..." maxlength="120" style="flex:2" onkeypress="if(event.key==='Enter')addMsg()"/>
+        <button class="msg-btn" onclick="addMsg()">Leave Tribute ✦</button>
+      </div>
+      <div class="msg-wall" id="msgWall">
+        <div class="msg-empty" id="msgEmpty">Be the first to leave a tribute on this wall.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-bn">আমার ভাষা, আমার গর্ব — আমার পরিচয়</div>
+  <div class="footer-en">"My language, my pride, my identity" — In memory of the Language Martyrs of 21 February, 1952</div>
+  <div class="footer-mt">International Mother Language Day · UNESCO 1999 · Observed Globally Since 2000</div>
+</footer>
+
+<script>
+// ===== DATA =====
+const martyrs=[
+  {bn:"আবুল বরকত",en:"Abul Barkat",age:"Age 22 · Student, Political Science, Dhaka University",emoji:"🕯️",
+   story:"Born in Murshidabad, Barkat was among the most vocal in the movement. He joined the February 21st protest and was shot in the chest near the Medical College. He died that same evening. He was 22.",
+   quote:"\"They fired, but they could not silence us. We are not afraid.\"",tribute:"Youngest heart, loudest voice."},
+  {bn:"রফিকউদ্দিন আহমেদ",en:"Rafiquddin Ahmed",age:"Age 26 · Printing press worker, Manikganj",emoji:"🕯️",
+   story:"Rafiq came from a modest family. He was not a student, but stood with the students because he believed language was the soul of a people. He was shot near the Dhaka Medical College gate.",
+   quote:"\"A man who does not speak his mother tongue is already half dead.\"",tribute:"The printer who wrote in blood."},
+  {bn:"আবদুল জব্বার",en:"Abul Jabbar",age:"Age 30 · Laborer — visiting his sick mother in hospital",emoji:"🕯️",
+   story:"Jabbar was not part of the protest. He had come to Dhaka from Gafargaon only to visit his sick mother in hospital. A bullet found him in the crowd. He died not as a protester — but as a son.",
+   quote:"\"Tell my mother I was near her. Tell her I did nothing wrong.\"",tribute:"He was just visiting his mother."},
+  {bn:"শফিউর রহমান",en:"Shafiur Rahman",age:"Age 24 · Court clerk, Dhaka High Court",emoji:"🕯️",
+   story:"Shafiur worked quietly as a court clerk. He was walking near the procession when police opened fire. Shot and wounded, he died the following day — soft-spoken, taken by a violent moment.",
+   quote:"\"We are not asking for much. We are only asking to speak as ourselves.\"",tribute:"The quiet man with the loudest cause."}
+];
+const tlData=[
+  {y:"১৯৪৭",d:"১৪ আগস্ট",t:"ভারত বিভাজন",bn:"দেশ ভাগ হলো",desc:"পাকিস্তান জন্ম নিল। পূর্ব বাংলা হলো পূর্ব পাকিস্তান — পাঁচ কোটি ছাপান্ন লক্ষ বাংলাভাষী মানুষ এমন একটি দেশের নাগরিক হলো যার শাসকশ্রেণি কথা বলে উর্দুতে।"},
+  {y:"১৯৪৮",d:"২৩ ফেব্রুয়ারি",t:"প্রথম প্রতিবাদ",bn:"আগুনের প্রথম স্ফুলিঙ্গ",desc:"পাকিস্তান গণপরিষদ ঘোষণা করল — উর্দুই হবে একমাত্র রাষ্ট্রভাষা। বাংলার ছাত্ররা তাৎক্ষণিকভাবে প্রতিবাদে নামল। আন্দোলনের বীজ বোনা হলো।"},
+  {y:"১৯৪৮",d:"২১ মার্চ",t:"জিন্নাহর ঘোষণা",bn:"ঢাকায় অপমানের দিন",desc:"ঢাকায় জিন্নাহ বললেন: 'উর্দু এবং কেবল উর্দুই হবে পাকিস্তানের রাষ্ট্রভাষা।' জনতা হৈচৈ করে উঠল। সেই মুহূর্ত ইতিহাসে লেখা হয়ে গেল।"},
+  {y:"১৯৫২",d:"২৬ জানুয়ারি",t:"চূড়ান্ত আদেশ",bn:"শেষ সীমা অতিক্রম",desc:"প্রধানমন্ত্রী নাজিমউদ্দিন ঘোষণা করলেন উর্দুই থাকবে একমাত্র রাষ্ট্রভাষা। ঢাকা বিশ্ববিদ্যালয়ের ছাত্ররা গণআন্দোলনের ডাক দিল।"},
+  {y:"১৯৫২",d:"২০ ফেব্রুয়ারি",t:"১৪৪ ধারা জারি",bn:"নিষেধের দেয়াল",desc:"সরকার সব জনসমাবেশ নিষিদ্ধ করল। ১৪৪ ধারা জারি হলো। ছাত্ররা সিদ্ধান্ত নিল — তারা তবুও মিছিল করবে।"},
+  {y:"১৯৫২",d:"২১ ফেব্রুয়ারি",t:"সেই অমর দিন",bn:"রক্তে রাঙা একুশ",desc:"ছাত্ররা ঢাকা বিশ্ববিদ্যালয় প্রাঙ্গণে ১৪৪ ধারা ভেঙে মিছিল বের করল। পুলিশ গুলি চালাল। বরকত, রফিক, জব্বার, শফিউর শহিদ হলেন। পৃথিবী বদলে গেল।"},
+  {y:"১৯৫২",d:"২২-২৩ ফেব্রুয়ারি",t:"শোক ও জাগরণ",bn:"রক্তের পর উত্থান",desc:"হত্যার খবর ছড়িয়ে পড়ল পূর্ব পাকিস্তান জুড়ে। ব্যাপক ধর্মঘট শুরু হলো। ভাষা আন্দোলন আর থামানো সম্ভব হলো না।"},
+  {y:"১৯৫৬",d:"২৯ ফেব্রুয়ারি",t:"বাংলার স্বীকৃতি",bn:"রক্তের বিনিময়ে অধিকার",desc:"পাকিস্তানের সংবিধান অবশেষে উর্দুর পাশাপাশি বাংলাকেও রাষ্ট্রভাষা হিসেবে স্বীকার করল। আংশিক বিজয় — কিন্তু রক্তের বিনিময়ে অর্জিত।"},
+  {y:"১৯৭১",d:"২৬ মার্চ",t:"বাংলাদেশের জন্ম",bn:"স্বাধীনতার ভোর",desc:"ভাষা আন্দোলনের বীজ থেকে জন্ম নিল স্বাধীনতা। বাংলাদেশ স্বাধীন হলো। ১৯৫২ শুধু ভাষার জন্য ছিল না — এটি ছিল একটি জাতির জন্মের লড়াই।"},
+  {y:"১৯৯৯",d:"১৭ নভেম্বর",t:"ইউনেস্কোর স্বীকৃতি",bn:"বিশ্বের দরবারে একুশ",desc:"ইউনেস্কো ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করল। ঢাকার শহিদদের স্মৃতি এখন সমগ্র মানবজাতির।"}
+];
+const dykFacts=[
+  "Abul Jabbar was not a protester. He had come to Dhaka only to visit his sick mother in hospital when he was shot.",
+  "Shafiqul Islam was only 17 years old — the youngest person to die on February 21st, 1952.",
+  "The Shaheed Minar was first built days after the killings, then demolished by Pakistani authorities, then rebuilt by students overnight.",
+  "UNESCO chose February 21st as International Mother Language Day specifically because of the 1952 Dhaka massacre.",
+  "Bangladesh is the only country in the world that fought a movement specifically over the right to speak its mother language.",
+  "The slogan 'রাষ্ট্রভাষা বাংলা চাই' means 'We demand Bengali as the state language.' It echoed through Dhaka streets in 1952.",
+  "Rafiquddin Ahmed worked at his father's printing press — he was not a student. He joined out of pure conviction.",
+  "Over 7,000 languages are spoken in the world today. International Mother Language Day honors every single one."
+];
+const noteColors=['#E8C5A0','#C8D9A0','#E8A0A0','#A0C8D9','#D9A0C8','#D9C8A0','#A0D9C8','#E8D0A0'];
+const sColors=['#8B0000','#2D5016','#B5832A','#4A2080','#1A4A1A'];
+const cColors=['#C44040','#4A7A3A','#C8973A','#5A7AC8','#C85A8A','#7AC84A','#C8704A','#4AC8C8','#8A4AC8','#C8C84A'];
+const signs=['রাষ্ট্রভাষা\nবাংলা\nচাই','বাংলা\nআমার\nমায়ের\nভাষা','আমাদের\nদাবি\nমানতে\nহবে','উর্দু নয়\nবাংলা\nচাই'];
+const bn=['অ','আ','ক','খ','গ','চ','জ','ন','ত','দ','প','ব','ম','য','র','ল','শ','স','হ','ভ','ষা','বা','মা','ংলা'];
+// -- Bengali translation dictionary (word-level, 200+ entries) --
+
+
+
+
+let litCount=0,flowerCount=0,dykClosed=false,dykTimer=null;
+let soundEnabled=false,audioCtx=null,ambientNodes=[];
+const chatHist=[];
+
+document.addEventListener('DOMContentLoaded',()=>{
+  buildLetters(); buildMarch(); buildCrowd(); buildBricks();
+  buildTimeline(); buildCandles(); setupFlowers();
+  setupReveal(); setupDyk(); setupTLdrag(); loadMsgs();
+  document.getElementById('speakIn').addEventListener('keypress',e=>{ if(e.key==='Enter') renderCalli(); });
+});
+
+function buildLetters(){
+  const c=document.getElementById('lettersRain');
+  for(let i=0;i<26;i++){
+    const el=document.createElement('div');
+    el.className='letter';
+    el.textContent=bn[Math.floor(Math.random()*bn.length)];
+    const isRed=Math.random()>0.5;
+    el.style.cssText=`left:${Math.random()*100}%;font-size:${Math.random()*1.5+0.7}rem;animation-duration:${Math.random()*9+6}s;animation-delay:${Math.random()*12}s;color:rgba(${isRed?'196,30,58':'45,80,22'},${Math.random()*0.45+0.15})`;
+    c.appendChild(el);
+  }
+}
+
+function buildMarch(){
+  ['sg1','sg2'].forEach((id,gi)=>{
+    const g=document.getElementById(id);
+    for(let i=0;i<12;i++){
+      const f=document.createElement('div');
+      f.className='figure';
+      const hasBanner=i===3;
+      const hasSign=i%4===1&&!hasBanner;
+      f.style.animationDelay=`${Math.random()*0.6}s`;
+      f.innerHTML=`<div style="position:relative">
+        ${hasBanner?`<div class="fig-banner" style="background:${sColors[0]}">রাষ্ট্রভাষা\nবাংলা চাই</div>`:''}
+        ${hasSign?`<div class="fig-sign" style="background:${sColors[i%5]};padding:2px">${signs[i%4].replace(/\n/g,'<br>')}</div>`:''}
+        <div class="fig-head"></div>
+        <div class="fig-torso" style="background:hsl(${Math.random()*60+100},30%,${14+gi*4}%)"></div>
+        <div class="fig-legs"></div>
+      </div>`;
+      g.appendChild(f);
+    }
+  });
+}
+
+function buildCrowd(){
+  const crowd=document.getElementById('psCrowd');
+  for(let i=0;i<22;i++){
+    const col=cColors[i%cColors.length];
+    const sc=sColors[i%sColors.length];
+    const sign=signs[i%signs.length];
+    const sl=sign.split('\n');
+    const sz=0.65+Math.random()*0.55;
+    const hasSign=i%3!==1;
+    const sr=hasSign?(Math.random()>0.5?'right':'left'):'';
+    const sx=sr==='right'?32:5;
+    const lx=sr==='right'?44:19;
+    const f=document.createElement('div');
+    f.className='ps-figure';
+    f.style.cssText=`transform-origin:bottom center;transform:scale(${sz});margin-bottom:${Math.random()*10|0}px`;
+    f.innerHTML=`<svg width="52" height="${85+Math.random()*20|0}" viewBox="0 0 52 110">
+      ${hasSign?`<rect x="${sx}" y="10" width="26" height="36" fill="${sc}" rx="1"/>
+      ${sl.slice(0,3).map((t,ti)=>`<text x="${lx}" y="${22+ti*8}" font-family="Noto Sans Bengali" font-size="5" fill="white" text-anchor="middle">${t}</text>`).join('')}
+      <line x1="${sx+2}" y1="46" x2="${sx+2}" y2="58" stroke="#3a2010" stroke-width="2"/>`:''}
+      <ellipse cx="26" cy="44" rx="8" ry="9" fill="${col}" opacity="0.85"/>
+      <rect x="20" y="53" width="12" height="24" fill="${col}" rx="2"/>
+      <line x1="20" y1="58" x2="12" y2="72" stroke="${col}" stroke-width="5" stroke-linecap="round"/>
+      <line x1="32" y1="58" x2="${hasSign&&sr==='right'?40:40}" y2="72" stroke="${col}" stroke-width="5" stroke-linecap="round"/>
+      <line x1="23" y1="77" x2="19" y2="103" stroke="${col}" stroke-width="5" stroke-linecap="round"/>
+      <line x1="29" y1="77" x2="33" y2="103" stroke="${col}" stroke-width="5" stroke-linecap="round"/>
+    </svg>`;
+    crowd.appendChild(f);
+  }
+}
+
+function buildBricks(){
+  const g=document.getElementById('bricksGrid');
+  martyrs.forEach((m,i)=>{
+    const b=document.createElement('div');
+    b.className='brick';
+    b.innerHTML=`<span class="brick-fl">🕯️</span><div class="brick-bn">${m.bn}</div><div class="brick-en">${m.en}</div>`;
+    b.onclick=()=>showMartyr(m,b);
+    g.appendChild(b);
+  });
+}
+function showMartyr(m,el){
+  document.querySelectorAll('.brick').forEach(b=>b.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('mpIcon').textContent=m.emoji;
+  document.getElementById('mpName').textContent=`${m.bn} — ${m.en}`;
+  document.getElementById('mpAge').textContent=m.age;
+  document.getElementById('mpStory').textContent=m.story;
+  document.getElementById('mpQuote').textContent=m.quote;
+  const p=document.getElementById('martyrPanel');
+  p.classList.remove('show');
+  setTimeout(()=>{p.classList.add('show');p.scrollIntoView({behavior:'smooth',block:'nearest'});},50);
+  playTone('martyr');
+}
+
+function buildTimeline(){
+  const t=document.getElementById('tlTrack');
+  tlData.forEach((ev,i)=>{
+    const item=document.createElement('div');
+    item.className='tl-item';
+    item.innerHTML='<div class="tl-card">'+
+      '<div class="tl-year">'+ev.y+'</div>'+
+      '<div class="tl-date">'+ev.d+'</div>'+
+      '<div class="tl-title">'+ev.t+'</div>'+
+      '<div class="tl-bn">'+ev.bn+'</div>'+
+      '<div class="tl-desc">'+ev.desc+'</div>'+
+      '</div><div class="tl-dot"></div>';
+    t.appendChild(item);
+  });
+}
+function setupTLdrag(){
+  const el=document.getElementById('tlScroll');
+  let dn=false,sx,sl;
+  el.addEventListener('mousedown',e=>{dn=true;sx=e.pageX-el.offsetLeft;sl=el.scrollLeft;});
+  el.addEventListener('mouseleave',()=>dn=false);
+  el.addEventListener('mouseup',()=>dn=false);
+  el.addEventListener('mousemove',e=>{if(!dn)return;e.preventDefault();el.scrollLeft=sl-(e.pageX-el.offsetLeft-sx)*1.5;});
+}
+
+function buildCandles(){
+  const row=document.getElementById('candlesRow');
+  martyrs.forEach((m,i)=>{
+    const w=document.createElement('div');
+    w.className='candle-wrap';
+    w.innerHTML=`<div class="candle">
+      <div class="c-glow" id="cg${i}"></div>
+      <div class="c-fbox"><div class="c-flame" id="cf${i}"><div class="c-outer"></div><div class="c-inner"></div></div></div>
+      <div class="c-wick"></div><div class="c-body"></div>
+    </div>
+    <div class="c-name">${m.en}<span class="c-bn">${m.bn}</span></div>
+    <div class="c-tribute">${m.tribute}</div>`;
+    w.onclick=()=>lightCandle(i,w);
+    row.appendChild(w);
+  });
+}
+function lightCandle(i,w){
+  if(w.classList.contains('lit'))return;
+  w.classList.add('lit');
+  document.getElementById(`cf${i}`).classList.add('lit');
+  document.getElementById(`cg${i}`).classList.add('lit');
+  litCount++;
+  playTone('candle');
+  if(litCount===5) setTimeout(()=>{document.getElementById('flamesCtr').innerHTML='<b style="color:var(--gold)">✦</b> All five flames burn. They are not forgotten. <b style="color:var(--gold)">✦</b>';},500);
+  else document.getElementById('litCount').textContent=litCount;
+}
+
+var tributeMessages=[
+  {bn:'তোমাদের রক্ত বৃথা যায়নি।\nআমরা ভুলিনি — আমরা কখনো ভুলব না।',en:'Your blood was not shed in vain.\nWe have not forgotten — we will never forget.'},
+  {bn:'মায়ের ভাষার জন্য তোমরা জীবন দিয়েছিলে।\nসেই ভাষায় আজও আমরা স্বপ্ন দেখি।',en:'You gave your lives for the language of our mothers.\nIn that very language, we still dream today.'},
+  {bn:'তোমাদের নাম আমাদের বুকে চিরকাল খোদাই।\nযতদিন বাংলা বেঁচে আছে — তোমরাও বেঁচে আছ।',en:'Your names are carved into our hearts forever.\nAs long as Bengali lives — so do you.'},
+  {bn:'একুশের ভোরে যে রক্ত ঝরেছিল,\nসেই রক্তের দামে কেনা আমার কথা বলার অধিকার।',en:'The blood that fell on the dawn of the 21st —\nthat blood is the price of my right to speak.'},
+  {bn:'তোমরা চলে গেছ, কিন্তু রেখে গেছ ভাষা।\nআমরা বেঁচে আছি সেই ভাষার কোলে।',en:'You left, but you left us language.\nWe live cradled in the words you died for.'}
+];
+var tributeIdx=0;
+var dragActive=false;
+var dragGhost=null;
+var dragEmoji='';
+
+function setupFlowers(){
+  var items=document.querySelectorAll('.flower-item');
+  items.forEach(function(item){
+    item.addEventListener('mousedown', function(e){
+      e.preventDefault();
+      beginDrag(e.clientX, e.clientY, item.dataset.flower, item);
+    });
+    item.addEventListener('touchstart', function(e){
+      e.preventDefault();
+      var t=e.touches[0];
+      beginDrag(t.clientX, t.clientY, item.dataset.flower, item);
+    },{passive:false});
+  });
+}
+
+function beginDrag(cx, cy, emoji, sourceEl){
+  if(dragActive) return;
+  dragActive=true;
+  dragEmoji=emoji;
+  sourceEl.style.opacity='0.4';
+
+  // create ghost that follows cursor
+  dragGhost=document.createElement('div');
+  dragGhost.style.cssText='position:fixed;pointer-events:none;z-index:9999;font-size:2.5rem;left:'+(cx-20)+'px;top:'+(cy-20)+'px;transition:none;user-select:none;';
+  dragGhost.textContent=emoji;
+  document.body.appendChild(dragGhost);
+
+  function onMouseMove(e){
+    if(!dragActive) return;
+    dragGhost.style.left=(e.clientX-20)+'px';
+    dragGhost.style.top=(e.clientY-20)+'px';
+  }
+  function onMouseUp(e){
+    endDrag(e.clientX, e.clientY, sourceEl);
+    document.removeEventListener('mousemove', onMouseMove);
+    document.removeEventListener('mouseup', onMouseUp);
+  }
+  function onTouchMove(e){
+    e.preventDefault();
+    var t=e.touches[0];
+    dragGhost.style.left=(t.clientX-20)+'px';
+    dragGhost.style.top=(t.clientY-20)+'px';
+  }
+  function onTouchEnd(e){
+    var t=e.changedTouches[0];
+    endDrag(t.clientX, t.clientY, sourceEl);
+    document.removeEventListener('touchmove', onTouchMove);
+    document.removeEventListener('touchend', onTouchEnd);
+  }
+  document.addEventListener('mousemove', onMouseMove);
+  document.addEventListener('mouseup', onMouseUp);
+  document.addEventListener('touchmove', onTouchMove, {passive:false});
+  document.addEventListener('touchend', onTouchEnd);
+}
+
+function endDrag(cx, cy, sourceEl){
+  dragActive=false;
+  sourceEl.style.opacity='1';
+  if(!dragGhost) return;
+
+  // get minar scene bounds
+  var minarEl=document.querySelector('.minar-scene');
+  var rect=minarEl.getBoundingClientRect();
+  var hitZone={
+    left: rect.left - 60,
+    right: rect.right + 60,
+    top: rect.top - 60,
+    bottom: rect.bottom + 80
+  };
+
+  var didHit = (cx >= hitZone.left && cx <= hitZone.right && cy >= hitZone.top && cy <= hitZone.bottom);
+
+  if(didHit){
+    // arc to minar centre
+    flyToMinar(dragGhost, cx, cy, rect, dragEmoji);
+    dragGhost=null;
+  } else {
+    // snap back
+    dragGhost.style.transition='all 0.4s ease';
+    dragGhost.style.opacity='0';
+    dragGhost.style.transform='scale(0.3)';
+    var g=dragGhost;
+    setTimeout(function(){ if(g) g.remove(); },400);
+    dragGhost=null;
+  }
+}
+
+function flyToMinar(ghost, fromX, fromY, minarRect, emoji){
+  var targetX = minarRect.left + minarRect.width/2;
+  var targetY = minarRect.top + minarRect.height * 0.75;
+  var dx = targetX - fromX;
+  var dy = targetY - fromY;
+  // use CSS animation with custom properties
+  ghost.style.setProperty('--tx', dx+'px');
+  ghost.style.setProperty('--ty', dy+'px');
+  ghost.style.setProperty('--tx2', (dx + (Math.random()*30-15))+'px');
+  ghost.style.setProperty('--ty2', (dy+20)+'px');
+  ghost.style.animation='throwArc 0.65s cubic-bezier(0.25,0.46,0.45,0.94) forwards';
+  setTimeout(function(){
+    if(ghost) ghost.remove();
+    landFlower(emoji);
+  }, 650);
+}
+
+function clickFlower(emoji, sourceEl){
+  // animate from source to minar
+  var rect=sourceEl.getBoundingClientRect();
+  var ghost=document.createElement('div');
+  ghost.style.cssText='position:fixed;pointer-events:none;z-index:9999;font-size:2.5rem;left:'+rect.left+'px;top:'+rect.top+'px;';
+  ghost.textContent=emoji;
+  document.body.appendChild(ghost);
+  var minarEl=document.querySelector('.minar-scene');
+  var mRect=minarEl.getBoundingClientRect();
+  flyToMinar(ghost, rect.left, rect.top, mRect, emoji);
+}
+
+function landFlower(f){
+  var base=document.getElementById('flowerBase');
+  var el=document.createElement('span');
+  el.className='dropped-flower'; el.textContent=f;
+  base.appendChild(el);
+  flowerCount++;
+  document.getElementById('flowerCnt').textContent=flowerCount+' offering'+(flowerCount===1?'':'s')+' left at the Minar';
+  playTone('flower');
+  showTributePopup(f);
+}
+
+function showTributePopup(emoji){
+  var msg=tributeMessages[tributeIdx % tributeMessages.length];
+  tributeIdx++;
+  document.getElementById('tributeFlowerEmoji').textContent=emoji;
+  document.getElementById('tributeBn').innerHTML=msg.bn.replace(/\n/g,'<br>');
+  document.getElementById('tributeEn').innerHTML=msg.en.replace(/\n/g,'<br>');
+  var popup=document.getElementById('tributePopup');
+  popup.classList.add('show');
+  playTone('chime');
+}
+
+function closeTributePopup(){
+  document.getElementById('tributePopup').classList.remove('show');
+}
+
+
+
+function loadMsgs(){
+  const seeds=[
+    {n:"Priya",t:"তোমাদের আত্মত্যাগ আমার ভাষাকে কণ্ঠস্বর দিয়েছে। Your sacrifice gave my language a voice."},
+    {n:"James",t:"I did not know this history — কিন্তু এখন জানি। I will never forget it."},
+    {n:"Amara",t:"Every language is a world. তোমরা একটি পৃথিবী রক্ষা করেছিলে।"},
+    {n:"Leila",t:"ভাষার জন্য জীবন দেওয়া — এই সাহস চিরকাল আমাদের অনুপ্রাণিত করবে।"},
+    {n:"রহিম",t:"একুশে ফেব্রুয়ারি শুধু একটি দিন নয় — এটি আমাদের আত্মার পরিচয়।"},
+    {n:"Sofia",t:"মাতৃভাষা মানে শুধু শব্দ নয় — it is the heartbeat of a people."}
+  ];
+  seeds.forEach(s=>renderMsg(s.n,s.t));
+  document.getElementById('msgEmpty').style.display='none';
+  try{ JSON.parse(localStorage.getItem('tributes')||'[]').forEach(m=>renderMsg(m.n,m.t)); }catch(e){}
+}
+function addMsg(){
+  const nm=document.getElementById('msgNm').value.trim()||'Anonymous';
+  const tx=document.getElementById('msgTx').value.trim();
+  if(!tx){document.getElementById('msgTx').focus();return;}
+  renderMsg(nm,tx);
+  document.getElementById('msgNm').value='';
+  document.getElementById('msgTx').value='';
+  document.getElementById('msgEmpty').style.display='none';
+  try{const s=JSON.parse(localStorage.getItem('tributes')||'[]');s.push({n:nm,t:tx});localStorage.setItem('tributes',JSON.stringify(s));}catch(e){}
+  playTone('chime');
+}
+function renderMsg(nm,tx){
+  const wall=document.getElementById('msgWall');
+  const rot=(Math.random()*6-3).toFixed(1);
+  const col=noteColors[Math.floor(Math.random()*noteColors.length)];
+  const note=document.createElement('div');
+  note.className='msg-note';
+  note.style.cssText=`--rot:${rot}deg;background:${col}`;
+  note.innerHTML=`<div class="msg-note-nm">${nm}</div><div>${tx}</div>`;
+  wall.insertBefore(note,wall.firstChild);
+}
+
+function setupDyk(){
+  const checkpoints=[
+    {id:'martyrs',fact:0},{id:'timeline',fact:2},{id:'minar',fact:3},
+    {id:'flames',fact:1},{id:'ai-studio',fact:6},{id:'speak',fact:7}
+  ];
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting&&!dykClosed){
+        const cp=checkpoints.find(c=>c.id===e.target.id);
+        if(cp){showDyk(dykFacts[cp.fact]);obs.unobserve(e.target);}
+      }
+    });
+  },{threshold:0.35});
+  checkpoints.forEach(cp=>{const el=document.getElementById(cp.id);if(el)obs.observe(el);});
+}
+function showDyk(text){
+  document.getElementById('dykText').textContent=text;
+  const card=document.getElementById('dykCard');
+  card.classList.add('show');
+  clearTimeout(dykTimer);
+  dykTimer=setTimeout(()=>card.classList.remove('show'),6500);
+}
+function closeDyk(){document.getElementById('dykCard').classList.remove('show');dykClosed=true;}
+
+function setupReveal(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+  },{threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}
+
+function switchTab(id){
+  const ids=['letter','translate','poem','guide'];
+  document.querySelectorAll('.ai-tab').forEach((t,i)=>t.classList.toggle('active',ids[i]===id));
+  document.querySelectorAll('.ai-panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById(`tab-${id}`).classList.add('active');
+}
+
+/* ── All AI features use curated pre-written responses — no API key needed ── */
+
+
+// ===== BENGALI TRANSLATION DICTIONARY =====
+var bnDict = {
+  // ── 30 most common words people want to translate ──
+  'i love you':         'আমি তোমাকে ভালোবাসি',
+  'i miss you':         'আমি তোমাকে মিস করি',
+  'how are you':        'তুমি কেমন আছ',
+  'how are you?':       'তুমি কেমন আছ?',
+  'thank you':          'ধন্যবাদ',
+  'i am sorry':         'আমি দুঃখিত',
+  'good morning':       'শুভ সকাল',
+  'good night':         'শুভ রাত্রি',
+  'good evening':       'শুভ সন্ধ্যা',
+  'happy birthday':     'শুভ জন্মদিন',
+  'congratulations':    'অভিনন্দন',
+  'welcome':            'স্বাগতম',
+  'goodbye':            'বিদায়',
+  'never forget':       'কখনো ভুলব না',
+  'i will remember':    'আমি মনে রাখব',
+  'rest in peace':      'চিরশান্তিতে থাকুন',
+  'be strong':          'শক্ত থাকো',
+  'never give up':      'কখনো হাল ছেড়ো না',
+  'i am with you':      'আমি তোমার সাথে আছি',
+  'you are my hero':    'তুমি আমার নায়ক',
+  'long live bangladesh':'বাংলাদেশ দীর্ঘজীবী হোক',
+  'my language':        'আমার ভাষা',
+  'mother tongue':      'মাতৃভাষা',
+  'i am proud':         'আমি গর্বিত',
+  'i believe in you':   'আমি তোমাকে বিশ্বাস করি',
+  'you are beautiful':  'তুমি সুন্দর',
+  'i am happy':         'আমি খুশি',
+  'i am sad':           'আমি দুঃখী',
+  'what is your name':  'তোমার নাম কি',
+  'my name is':         'আমার নাম',
+  // ── Common single words ──
+  'love':        'ভালোবাসা',
+  'mother':      'মা',
+  'father':      'বাবা',
+  'friend':      'বন্ধু',
+  'family':      'পরিবার',
+  'home':        'বাড়ি',
+  'freedom':     'স্বাধীনতা',
+  'peace':       'শান্তি',
+  'hope':        'আশা',
+  'dream':       'স্বপ্ন',
+  'courage':     'সাহস',
+  'sacrifice':   'আত্মত্যাগ',
+  'language':    'ভাষা',
+  'heart':       'হৃদয়',
+  'soul':        'আত্মা',
+  'truth':       'সত্য',
+  'life':        'জীবন',
+  'death':       'মৃত্যু',
+  'blood':       'রক্ত',
+  'pride':       'গর্ব',
+  'identity':    'পরিচয়',
+  'history':     'ইতিহাস',
+  'memory':      'স্মৃতি',
+  'nation':      'জাতি',
+  'country':     'দেশ',
+  'martyr':      'শহীদ',
+  'hero':        'বীর',
+  'beautiful':   'সুন্দর',
+  'happy':       'খুশি',
+  'sad':         'দুঃখী',
+  'strong':      'শক্তিশালী',
+  'brave':       'সাহসী',
+  'today':       'আজ',
+  'tomorrow':    'আগামীকাল',
+  'always':      'সবসময়',
+  'never':       'কখনো না',
+  'forever':     'চিরকাল',
+  'yes':         'হ্যাঁ',
+  'no':          'না',
+  'please':      'অনুগ্রহ করে',
+  'sorry':       'ক্ষমা করবেন',
+  'thanks':      'ধন্যবাদ',
+  'hello':       'হ্যালো',
+  'bye':         'বিদায়',
+  'sister':      'বোন',
+  'brother':     'ভাই',
+  'child':       'সন্তান',
+  'sky':         'আকাশ',
+  'sun':         'সূর্য',
+  'moon':        'চাঁদ',
+  'star':        'তারা',
+  'flower':      'ফুল',
+  'water':       'জল',
+  'fire':        'আগুন',
+  'light':       'আলো',
+  'night':       'রাত',
+  'morning':     'সকাল',
+  'rain':        'বৃষ্টি',
+  'river':       'নদী',
+  'bangladesh':  'বাংলাদেশ',
+  'bengali':     'বাংলা',
+  'dhaka':       'ঢাকা',
+  'shaheed':     'শহীদ',
+  'ekushey':     'একুশে',
+  'february':    'ফেব্রুয়ারি',
+  // ── Pronouns & connectors for sentence building ──
+  'i':     'আমি',
+  'you':   'তুমি',
+  'we':    'আমরা',
+  'they':  'তারা',
+  'my':    'আমার',
+  'your':  'তোমার',
+  'our':   'আমাদের',
+  'and':   'এবং',
+  'but':   'কিন্তু',
+  'for':   'জন্য',
+  'with':  'সাথে',
+  'not':   'না',
+  'very':  'খুব',
+  'only':  'শুধু'
+};
+
+function translateToBengali(text) {
+  if (!text || !text.trim()) return {bn:'আমার ভাষা', meaning:'My Language'};
+  var input = text.trim();
+  // Strip trailing punctuation for matching but remember it
+  var punct = '';
+  if ('?!.,'.indexOf(input[input.length-1]) >= 0) {
+    punct = input[input.length-1];
+    input = input.slice(0,-1).trim();
+  }
+  var lower = input.toLowerCase();
+
+  // 1. Full phrase match (with and without punctuation)
+  if (bnDict[lower + punct]) return {bn: bnDict[lower+punct], meaning: text};
+  if (bnDict[lower]) return {bn: bnDict[lower] + punct, meaning: text};
+
+  // 2. Word-by-word: split, match longest phrases first
+  var words = lower.split(/\s+/);
+  var out = [];
+  var i = 0;
+  while (i < words.length) {
+    var matched = false;
+    for (var len = Math.min(5, words.length - i); len >= 1; len--) {
+      var phrase = words.slice(i, i+len).join(' ');
+      if (bnDict[phrase]) {
+        out.push(bnDict[phrase]);
+        i += len;
+        matched = true;
+        break;
+      }
+    }
+    if (!matched) {
+      out.push(words[i]); // keep original word if no match
+      i++;
+    }
+  }
+  return {bn: out.join(' ') + punct, meaning: text};
+}
+
+var calliDict = {
+  'i love you':'আমি তোমাকে ভালোবাসি',
+  'i miss you':'আমি তোমাকে মিস করি',
+  'how are you':'তুমি কেমন আছ',
+  'thank you':'ধন্যবাদ',
+  'good morning':'শুভ সকাল',
+  'good night':'শুভ রাত্রি',
+  'happy birthday':'শুভ জন্মদিন',
+  'never give up':'কখনো হাল ছেড়ো না',
+  'i am sorry':'আমি দুঃখিত',
+  'rest in peace':'চিরশান্তিতে থাকুন',
+  'i am proud':'আমি গর্বিত',
+  'never forget':'কখনো ভুলব না',
+  'i will remember':'আমি মনে রাখব',
+  'my language':'আমার ভাষা',
+  'mother tongue':'মাতৃভাষা',
+  'be strong':'শক্ত থাকো',
+  'i love bengali':'আমি বাংলাকে ভালোবাসি',
+  'long live bangladesh':'বাংলাদেশ দীর্ঘজীবী হোক',
+  'love':'ভালোবাসা',
+  'mother':'মা',
+  'father':'বাবা',
+  'friend':'বন্ধু',
+  'family':'পরিবার',
+  'home':'বাড়ি',
+  'freedom':'স্বাধীনতা',
+  'peace':'শান্তি',
+  'hope':'আশা',
+  'dream':'স্বপ্ন',
+  'courage':'সাহস',
+  'heart':'হৃদয়',
+  'soul':'আত্মা',
+  'truth':'সত্য',
+  'life':'জীবন',
+  'blood':'রক্ত',
+  'pride':'গর্ব',
+  'hero':'বীর',
+  'martyr':'শহীদ',
+  'language':'ভাষা',
+  'memory':'স্মৃতি',
+  'sacrifice':'আত্মত্যাগ',
+  'identity':'পরিচয়',
+  'nation':'জাতি',
+  'country':'দেশ',
+  'sky':'আকাশ',
+  'flower':'ফুল',
+  'beautiful':'সুন্দর',
+  'brave':'সাহসী',
+  'happy':'খুশি',
+  'today':'আজ',
+  'forever':'চিরকাল',
+  'yes':'হ্যাঁ',
+  'no':'না',
+  'hello':'হ্যালো',
+  'goodbye':'বিদায়',
+  'sorry':'ক্ষমা করবেন',
+  'thanks':'ধন্যবাদ',
+  'sister':'বোন',
+  'brother':'ভাই',
+  'bangladesh':'বাংলাদেশ',
+  'bengali':'বাংলা',
+  'dhaka':'ঢাকা'
+};
+
+function renderCalli() {
+  var v = document.getElementById('speakIn').value.trim();
+  var calliTxt = document.getElementById('calliTxt');
+  var calliMn  = document.getElementById('calliMn');
+  var calliSb  = document.getElementById('calliSb');
+
+  function showResult(bn, label) {
+    calliTxt.classList.remove('show');
+    calliMn.classList.remove('show');
+    calliSb.classList.remove('show');
+    setTimeout(function(){
+      calliTxt.textContent = bn;
+      calliMn.textContent  = label;
+      calliTxt.classList.add('show');
+      calliMn.classList.add('show');
+      calliSb.classList.add('show');
+    }, 150);
+    playTone('chime');
+  }
+
+  if (!v) { showResult('আমার ভাষা', 'My Language'); return; }
+
+  var lower = v.toLowerCase().trim();
+
+  // 1. Full phrase match
+  if (calliDict[lower]) { showResult(calliDict[lower], '"' + v + '" in Bengali'); return; }
+
+  // 2. Word-by-word — try longest match first
+  var words = lower.split(' ');
+  var out = [];
+  var allMatched = true;
+  var i = 0;
+  while (i < words.length) {
+    var matched = false;
+    for (var len = Math.min(4, words.length - i); len >= 1; len--) {
+      var phrase = words.slice(i, i + len).join(' ');
+      if (calliDict[phrase]) {
+        out.push(calliDict[phrase]);
+        i += len;
+        matched = true;
+        break;
+      }
+    }
+    if (!matched) {
+      out.push(words[i]);
+      allMatched = false;
+      i++;
+    }
+  }
+
+  var bn = out.join(' ');
+  var label = allMatched ? '"' + v + '" in Bengali' : '"' + v + '" — partial translation';
+  showResult(bn, label);
+}
+
+// ===== AI MEMORIAL STUDIO — ALL PRE-WRITTEN, NO API NEEDED =====
+
+var martyrLetters = {};
+martyrLetters['Abul Barkat'] = 'Dear children of Bangladesh,\n\nI am writing this in the last light I may ever see. My name is Abul Barkat. I am twenty-two years old, and tonight I do not know if I will see twenty-three.\n\nThey shot at us today. I felt it before I understood it — a strange warmth in my chest, then the street rising up to meet me. Around me, my friends were still shouting. The slogan did not stop. That is what I want you to remember: the slogan did not stop.\n\nI study political science. I know what language means to a people — it is not just words. It is the shape of a mother\'s voice. It is the first sound you understood. If they take your language, they take your memory of who you are.\n\nI do not regret today. I only wish I could have seen the Bangladesh I believe is coming.\n\nSpeak Bengali. Say it loudly. That is all I ask.\n\n— আবুল বরকত, Abul Barkat\nFebruary 21, 1952';
+
+martyrLetters['Rafiquddin Ahmed'] = 'Dear future generations,\n\nI am not a student. I want you to know that. I work at my father\'s printing press in Manikganj — I set type, I ink the plates, I know the weight of letters in my hands.\n\nMaybe that is why I could not stay away today. A printer understands, more than anyone, that words are sacred. When they said our language could not be the language of our nation, I felt it like a theft — not of property, but of something deeper.\n\nSo I came. Not because anyone told me to. Because some things are simply wrong, and a man who sees a wrong and turns away has already lost something he cannot name.\n\nI do not know what will happen to me before morning. But I know this: the letters I set in the press were Bengali words. They always will be.\n\nTake care of the language. Take care of each other.\n\n— রফিকউদ্দিন আহমেদ, Rafiquddin Ahmed';
+
+martyrLetters['Abul Jabbar'] = 'Dear ones,\n\nI came to Dhaka only to see my mother. She is ill in the hospital and I could not stay away. I am a simple man from Gafargaon — I did not come here to protest, to march, to make history.\n\nBut when I saw the students in the street, when I heard what they were shouting for, I stopped walking. And when the shots came, I was still standing there.\n\nI want my mother to know I was not doing anything wrong. I was only standing near people who were asking for something that should never have needed asking — the right to speak the words she taught me. The right to call her "মা" in the language she gave me.\n\nIf you are reading this, it means the language survived. Hold it close. It cost more than you know.\n\n— আবদুল জব্বার, Abul Jabbar';
+
+martyrLetters['Shafiur Rahman'] = 'Dear Bangladesh,\n\nI am a clerk at the High Court. I deal in documents, in the careful weight of official words. I know what it means when a state decides what language has power and what language does not.\n\nI was walking near the procession — not in it, just near it. Close enough to hear the words. Close enough to feel, for one bright moment, that something was changing.\n\nI have always been a quiet man. I believed in patience, in process, in waiting for justice through proper channels. But standing there today, I understood: there are moments when history does not wait for proper channels. History happens in the street.\n\nI am proud I was in that street. Even now.\n\nSpeak your mother tongue without apology.\n\n— শফিউর রহমান, Shafiur Rahman';
+
+
+function genLetter() {
+  var sel = document.getElementById('martyrSel').value;
+  if (!sel) return;
+  var res = document.getElementById('letterRes');
+  res.className = 'ai-result show';
+  res.innerHTML = '<span class="ai-loading">✦ Writing their letter...</span>';
+  setTimeout(function(){
+    var letter = null;
+    if (sel.indexOf('Abul Barkat') >= 0) letter = martyrLetters['Abul Barkat'];
+    else if (sel.indexOf('Rafiquddin') >= 0) letter = martyrLetters['Rafiquddin Ahmed'];
+    else if (sel.indexOf('Jabbar') >= 0) letter = martyrLetters['Abul Jabbar'];
+    else if (sel.indexOf('Shafiur') >= 0) letter = martyrLetters['Shafiur Rahman'];
+    else letter = martyrLetters['Abul Barkat'];
+    res.style.whiteSpace = 'pre-wrap';
+    res.textContent = letter;
+  }, 900);
+}
+
+var bnTranslateMap = {
+  'i love you':'বাংলা: আমি তোমাকে ভালোবাসি\n\nঅর্থ: This phrase, spoken in Bengali, carries the full weight of the Language Movement — a movement where young men died so that love, grief, and longing could be expressed in their mother tongue.',
+  'freedom':'বাংলা: স্বাধীনতা\n\nঅর্থ: স্বাধীনতা (Shadhinata) means freedom. The Language Movement of 1952 was the first seed of Bangladesh\'s independence in 1971 — a freedom rooted in the right to speak Bengali.',
+  'mother':'বাংলা: মা\n\nঅর্থ: মা (Ma) — mother. The movement is called a fight for the mother tongue (মাতৃভাষা). Every martyr died protecting the language their mother first spoke to them.',
+  'language':'বাংলা: ভাষা\n\nঅর্থ: ভাষা (Bhasha) means language — the soul of February 21st. The martyrs died so Bengali would never be silenced.',
+  'never forget':'বাংলা: কখনো ভুলব না\n\nঅর্থ: These words echo through every Ekushey February ceremony, where millions walk barefoot to the Shaheed Minar at dawn.',
+  'remember':'বাংলা: মনে রাখব\n\nঅর্থ: To remember — the Shaheed Minar exists so no generation forgets the price paid for the right to say "আমার ভাষা" — my language.',
+  'sacrifice':'বাংলা: আত্মত্যাগ\n\nঅর্থ: Five young men made the ultimate sacrifice on February 21, 1952. Their sacrifice became the foundation of a nation.',
+  'hope':'বাংলা: আশা\n\nঅর্থ: The Language Movement was born from the hope that a people\'s identity could not be erased by decree.',
+  'courage':'বাংলা: সাহস\n\nঅর্থ: It took extraordinary courage to march on February 21 knowing the government had banned gatherings. The martyrs had it in full.',
+  'love':'বাংলা: ভালোবাসা\n\nঅর্থ: Love of language, love of identity — ভালোবাসা is what drove ordinary people to stand in front of rifles on February 21, 1952.',
+  'peace':'বাংলা: শান্তি\n\nঅর্থ: শান্তি — peace. The martyrs rest in the peace they gave their lives for. Their graves at Azimpur are visited every February 21st at dawn.',
+  'home':'বাংলা: বাড়ি / মাটি\n\nঅর্থ: Home — বাড়ি (home) and মাটি (homeland soil). For the martyrs, language was home. To speak Bengali was to belong somewhere completely.',
+  'blood':'বাংলা: রক্ত\n\nঅর্থ: রক্ত — blood. The blood of Barkat, Rafiq, Jabbar, Shafiur and Shafiqul on the streets of Dhaka is what International Mother Language Day commemorates every February 21st.',
+  'identity':'বাংলা: পরিচয়\n\nঅর্থ: পরিচয় — identity. The Language Movement was fundamentally a fight for identity: the right to be Bengali, to be recognised, to exist as yourself.',
+  'dream':'বাংলা: স্বপ্ন\n\nঅর্থ: স্বপ্ন — dream. Shafiqul Islam was 17 when he died. His dream of a Bangladesh that could speak its own language came true — nineteen years later.'
+};
+
+function tryWord(el) {
+  document.getElementById('speakIn').value = el.textContent.trim();
+  renderCalli();
+}
+
+
+function translateMsg() {
+  var v = document.getElementById('transIn').value.trim();
+  if (!v) return;
+  var res = document.getElementById('transRes');
+  res.className = 'ai-result show';
+  res.innerHTML = '<span class="ai-loading">\u2726 Translating...</span>';
+
+  var engToBn = {
+    'i love you':'\u0986\u09ae\u09bf \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u09ad\u09be\u09b2\u09cb\u09ac\u09be\u09b8\u09bf',
+    'i miss you':'\u0986\u09ae\u09bf \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u09ae\u09bf\u09b8 \u0995\u09b0\u09bf',
+    'how are you':'\u09a4\u09c1\u09ae\u09bf \u0995\u09c7\u09ae\u09a8 \u0986\u099b',
+    'how are you?':'\u09a4\u09c1\u09ae\u09bf \u0995\u09c7\u09ae\u09a8 \u0986\u099b?',
+    'thank you':'\u09a7\u09a8\u09cd\u09af\u09ac\u09be\u09a6',
+    'i am sorry':'\u0986\u09ae\u09bf \u09a6\u09c1\u0983\u0996\u09bf\u09a4',
+    'good morning':'\u09b6\u09c1\u09ad \u09b8\u0995\u09be\u09b2',
+    'good night':'\u09b6\u09c1\u09ad \u09b0\u09be\u09a4\u09cd\u09b0\u09bf',
+    'good evening':'\u09b6\u09c1\u09ad \u09b8\u09a8\u09cd\u09a7\u09cd\u09af\u09be',
+    'happy birthday':'\u09b6\u09c1\u09ad \u099c\u09a8\u09cd\u09ae\u09a6\u09bf\u09a8',
+    'congratulations':'\u0985\u09ad\u09bf\u09a8\u09a8\u09cd\u09a6\u09a8',
+    'never forget':'\u0995\u0996\u09a8\u09cb \u09ad\u09c1\u09b2\u09ac \u09a8\u09be',
+    'i will remember':'\u0986\u09ae\u09bf \u09ae\u09a8\u09c7 \u09b0\u09be\u0996\u09ac',
+    'rest in peace':'\u099a\u09bf\u09b0\u09b6\u09be\u09a8\u09cd\u09a4\u09bf\u09a4\u09c7 \u09a5\u09be\u0995\u09c1\u09a8',
+    'never give up':'\u0995\u0996\u09a8\u09cb \u09b9\u09be\u09b2 \u099b\u09c7\u09dc\u09cb \u09a8\u09be',
+    'be strong':'\u09b6\u0995\u09cd\u09a4 \u09a5\u09be\u0995\u09cb',
+    'i am proud':'\u0986\u09ae\u09bf \u0997\u09b0\u09cd\u09ac\u09bf\u09a4',
+    'i am with you':'\u0986\u09ae\u09bf \u09a4\u09cb\u09ae\u09be\u09b0 \u09b8\u09be\u09a5\u09c7 \u0986\u099b\u09bf',
+    'you are my hero':'\u09a4\u09c1\u09ae\u09bf \u0986\u09ae\u09be\u09b0 \u09a8\u09be\u09af\u09bc\u0995',
+    'my language':'\u0986\u09ae\u09be\u09b0 \u09ad\u09be\u09b7\u09be',
+    'mother tongue':'\u09ae\u09be\u09a4\u09c3\u09ad\u09be\u09b7\u09be',
+    'long live bangladesh':'\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u09a6\u09c0\u09b0\u09cd\u0998\u099c\u09c0\u09ac\u09bf \u09b9\u09cb\u0995',
+    'i believe in you':'\u0986\u09ae\u09bf \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u09ac\u09bf\u09b6\u09cd\u09ac\u09be\u09b8 \u0995\u09b0\u09bf',
+    'you are beautiful':'\u09a4\u09c1\u09ae\u09bf \u09b8\u09c1\u09a8\u09cd\u09a6\u09b0',
+    'what is your name':'\u09a4\u09cb\u09ae\u09be\u09b0 \u09a8\u09be\u09ae \u0995\u09bf',
+    'i love bengali':'\u0986\u09ae\u09bf \u09ac\u09be\u0982\u09b2\u09be\u0995\u09c7 \u09ad\u09be\u09b2\u09cb\u09ac\u09be\u09b8\u09bf',
+    'we will never forget':'\u0986\u09ae\u09b0\u09be \u0995\u0996\u09a8\u09cb \u09ad\u09c1\u09b2\u09ac \u09a8\u09be',
+    'you are brave':'\u09a4\u09c1\u09ae\u09bf \u09b8\u09be\u09b9\u09b8\u09c0',
+    'love':'\u09ad\u09be\u09b2\u09cb\u09ac\u09be\u09b8\u09be',
+    'mother':'\u09ae\u09be',
+    'father':'\u09ac\u09be\u09ac\u09be',
+    'friend':'\u09ac\u09a8\u09cd\u09a7\u09c1',
+    'family':'\u09aa\u09b0\u09bf\u09ac\u09be\u09b0',
+    'home':'\u09ac\u09be\u09dc\u09bf',
+    'freedom':'\u09b8\u09cd\u09ac\u09be\u09a7\u09c0\u09a8\u09a4\u09be',
+    'peace':'\u09b6\u09be\u09a8\u09cd\u09a4\u09bf',
+    'hope':'\u0986\u09b6\u09be',
+    'dream':'\u09b8\u09cd\u09ac\u09aa\u09cd\u09a8',
+    'courage':'\u09b8\u09be\u09b9\u09b8',
+    'heart':'\u09b9\u09c3\u09a6\u09af\u09bc\u09bc',
+    'soul':'\u0986\u09a4\u09cd\u09ae\u09be',
+    'truth':'\u09b8\u09a4\u09cd\u09af',
+    'life':'\u099c\u09c0\u09ac\u09a8',
+    'blood':'\u09b0\u0995\u09cd\u09a4',
+    'pride':'\u0997\u09b0\u09cd\u09ac',
+    'identity':'\u09aa\u09b0\u09bf\u099a\u09af\u09bc',
+    'history':'\u0987\u09a4\u09bf\u09b9\u09be\u09b8',
+    'memory':'\u09b8\u09cd\u09ae\u09c3\u09a4\u09bf',
+    'language':'\u09ad\u09be\u09b7\u09be',
+    'sacrifice':'\u0986\u09a4\u09cd\u09ae\u09a4\u09cd\u09af\u09be\u0997',
+    'martyr':'\u09b6\u09b9\u09bf\u09a6',
+    'hero':'\u09ac\u09c0\u09b0',
+    'nation':'\u099c\u09be\u09a4\u09bf',
+    'country':'\u09a6\u09c7\u09b6',
+    'sister':'\u09ac\u09cb\u09a8',
+    'brother':'\u09ad\u09be\u0987',
+    'beautiful':'\u09b8\u09c1\u09a8\u09cd\u09a6\u09b0',
+    'brave':'\u09b8\u09be\u09b9\u09b8\u09c0',
+    'happy':'\u0996\u09c1\u09b6\u09bf',
+    'sad':'\u09a6\u09c1\u0983\u0996\u09c0',
+    'today':'\u0986\u099c',
+    'tomorrow':'\u0986\u0997\u09be\u09ae\u09c0\u0995\u09be\u09b2',
+    'forever':'\u099a\u09bf\u09b0\u0995\u09be\u09b2',
+    'always':'\u09b8\u09ac\u09b8\u09ae\u09af\u09bc',
+    'never':'\u0995\u0996\u09a8\u09cb \u09a8\u09be',
+    'sky':'\u0986\u0995\u09be\u09b6',
+    'flower':'\u09ab\u09c1\u09b2',
+    'yes':'\u09b9\u09cd\u09af\u09be\u0981',
+    'no':'\u09a8\u09be',
+    'hello':'\u09b9\u09cd\u09af\u09be\u09b2\u09cb',
+    'goodbye':'\u09ac\u09bf\u09a6\u09be\u09af\u09bc',
+    'sorry':'\u0995\u09cd\u09b7\u09ae\u09be \u0995\u09b0\u09ac\u09c7\u09a8',
+    'thanks':'\u09a7\u09a8\u09cd\u09af\u09ac\u09be\u09a6',
+    'welcome':'\u09b8\u09cd\u09ac\u09be\u0997\u09a4\u09ae',
+    'bangladesh':'\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6',
+    'bengali':'\u09ac\u09be\u0982\u09b2\u09be',
+    'dhaka':'\u09a2\u09be\u0995\u09be'
+  };
+
+  setTimeout(function(){
+    res.style.whiteSpace = 'pre-wrap';
+    var lower = v.toLowerCase().trim().replace(/[?!.,]$/,'');
+
+    // Check bnTranslateMap first (cultural context responses)
+    var keys = Object.keys(bnTranslateMap);
+    for (var i = 0; i < keys.length; i++) {
+      if (lower.indexOf(keys[i]) >= 0) {
+        res.textContent = bnTranslateMap[keys[i]];
+        return;
+      }
+    }
+
+    // Try word-by-word from engToBn
+    var words = lower.split(' ');
+    var out = [];
+    var anyMatched = false;
+    var j = 0;
+    while (j < words.length) {
+      var matched = false;
+      for (var len = Math.min(5, words.length - j); len >= 1; len--) {
+        var phrase = words.slice(j, j + len).join(' ');
+        if (engToBn[phrase]) {
+          out.push(engToBn[phrase]);
+          j += len;
+          matched = true;
+          anyMatched = true;
+          break;
+        }
+      }
+      if (!matched) { out.push(words[j]); j++; }
+    }
+
+    var bn = out.join(' ');
+    if (anyMatched) {
+      res.textContent = '\u09ac\u09be\u0982\u09b2\u09be: ' + bn + '\n\n\u0985\u09b0\u09cd\u09a5: Every word spoken in Bengali carries the memory of February 21, 1952 — when these men gave their lives so this language would never be silenced.';
+    } else {
+      res.textContent = '\u09ac\u09be\u0982\u09b2\u09be: (\u09ac\u09be\u0995\u09cd\u09af\u099f\u09bf \u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u0985\u09ad\u09bf\u09a7\u09be\u09a8\u09c7 \u09a8\u09c7\u0987)\n\nTry words like: love, freedom, mother, courage, sacrifice, hope, or phrases like "I love you", "never forget", "rest in peace".';
+    }
+  }, 600);
+}
+
+
+
+var bnPoems = [
+  {
+    title: 'রক্তের ঋণ',
+    lines: 'একুশের ভোরে যে রক্ত ঝরেছিল,\nসেই রক্তে লেখা আমার নাম।\nবরকত গেছে, রফিক গেছে,\nজব্বার গেছেন — তবু থামেনি দাম।\n\nমায়ের ভাষায় ডেকেছিলাম তোমায়,\nতুমি শুনেছিলে সেই ডাক।\nরাজপথে লুটিয়ে পড়েছিলে তুমি,\nতোমার বুকে গুলির আঘাত।\n\nআজও যখন বাংলায় লিখি,\nকলমে অনুভব করি তোমার ছোঁয়া।\nতোমাদের রক্তের ঋণ শোধ হবে না,\nশুধু বুকে রেখে যাই এই বেদনা।'
+  },
+  {
+    title: 'মায়ের ভাষা',
+    lines: 'যে ভাষায় মা "বাবা" বলে ডাকে,\nযে ভাষায় প্রথম কেঁদেছিলাম আমি —\nসেই ভাষা কেড়ে নেবে বলে\nতোমরা এসেছিলে হাতিয়ার হাতে।\n\nকিন্তু ভুলে গেছিলে তোমরা,\nভাষা শুধু শব্দ নয় —\nভাষা হলো মায়ের বুকের উত্তাপ,\nভাষা হলো সন্তানের পরিচয়।\n\nবরকতের বুক ছিঁড়ে গেল,\nজব্বার পড়লেন রাজপথে —\nকিন্তু ভাষা মরেনি, মরবেও না,\nবেঁচে আছে প্রতিটি বাংলা কথায়।'
+  },
+  {
+    title: 'একুশের শপথ',
+    lines: 'আজ আমি শপথ নিচ্ছি তোমাদের নামে,\nহে শহিদ, হে আমার ভাই —\nযতদিন বাংলা নদী বহে,\nযতদিন বাংলার আকাশে তারা জ্বলে,\nততদিন তোমাদের নাম বুকে রাখব।\n\nরফিক, তুমি প্রেসে অক্ষর সাজাতে,\nআজ তোমার নাম খোদাই ইতিহাসে।\nশফিউর, তুমি শুধু পথে ছিলে,\nকিন্তু তোমার রক্ত মিশে গেছে এই মাটিতে।\n\nতোমাদের জন্য যতটুকু করতে পারি —\nএই ভাষায় কথা বলব, এই ভাষায় স্বপ্ন দেখব,\nএই ভাষায় ভালোবাসব, এই ভাষায় মরব।'
+  },
+  {
+    title: 'ফেব্রুয়ারির চিঠি',
+    lines: 'প্রিয় বরকত,\nতুমি কি জানো —\nতোমার মৃত্যুর পর প্রতিটি ফেব্রুয়ারিতে\nলক্ষ মানুষ খালি পায়ে হাঁটে\nতোমার স্মৃতিতে ফুল দিতে।\n\nপ্রিয় জব্বার,\nমায়ের কাছে যাচ্ছিলে তুমি —\nমা পেলেন না তোমাকে,\nকিন্তু তুমি হয়ে গেলে\nকোটি মায়ের সন্তান।\n\nতোমরা চলে গেছ,\nকিন্তু রেখে গেছ একটি ভাষা,\nরেখে গেছ একটি জাতি,\nরেখে গেছ চিরন্তন একটি সত্য —\nমাতৃভাষার চেয়ে পবিত্র কিছু নেই।'
+  }
+];
+var poemIndex = 0;
+
+function genPoem() {
+  var nm = document.getElementById('poemNm').value.trim();
+  var mn = document.getElementById('poemMn').value.trim();
+  if (!nm && !mn) return;
+  var res = document.getElementById('poemRes');
+  res.className = 'ai-result show';
+  res.innerHTML = '<span class="ai-loading">✦ কবিতা লেখা হচ্ছে...</span>';
+  setTimeout(function(){
+    res.style.whiteSpace = 'pre-wrap';
+    var p = bnPoems[poemIndex % bnPoems.length];
+    poemIndex++;
+    var dedication = nm ? '[ ' + nm + '-এর জন্য উৎসর্গ ]\n\n' : '';
+    res.textContent = dedication + p.title + '\n\n' + p.lines + '\n\n— একুশের স্মরণে';
+  }, 1000);
+}
+
+var chatResponses = [
+  { keys:['who','martyr','died','barkat','rafiq','jabbar','shafiur','shafiqul','killed','names'],
+    r:'Five men were killed on February 21, 1952. Abul Barkat, 22, was a political science student at Dhaka University. Rafiquddin Ahmed, 26, was a printing press worker who joined out of conviction. Abul Jabbar, 30, had come to Dhaka only to visit his sick mother — he was not even a protester. Shafiur Rahman, 24, was a court clerk walking near the procession. And Shafiqul Islam was just 17 — the youngest. Each life was a universe.' },
+  { keys:['why','reason','cause','happen','movement','protest','march','urdu','language'],
+    r:'When Pakistan was created in 1947, its rulers declared Urdu — spoken by only 3% of the population — as the sole national language, despite 56 million Bengali speakers in East Pakistan. For Bengalis, language was identity, culture, and dignity. When students were banned from gathering on February 21 by Section 144, they marched anyway. Police opened fire. That day eventually became International Mother Language Day.' },
+  { keys:['minar','monument','shaheed','memorial','built','structure'],
+    r:'The Shaheed Minar was first built within days of the killings by students who refused to let the deaths go unmarked. Pakistani authorities demolished it. Students rebuilt it overnight. It was demolished again. Each time, it rose again. The permanent structure stands today near Dhaka Medical College, where the original blood was shed. Every February 21st at dawn, barefoot crowds lay flowers at its base.' },
+  { keys:['unesco','international','world','global','language day','1999','2000'],
+    r:'In 1999, UNESCO declared February 21st as International Mother Language Day — observed globally since 2000. The date was chosen specifically to honour the Dhaka martyrs of 1952. Today it celebrates the world\'s 7,000+ languages. What began as students bleeding on a Dhaka street is now a day that belongs to all of humanity.' },
+  { keys:['bangladesh','independence','1971','nation','country','born','liberation'],
+    r:'The Language Movement of 1952 planted the seed that became Bangladesh. If February 21 was the moment Bengalis said "we are our own people," then 1971 was when they proved it. After a brutal liberation war, Bangladesh was born on December 16, 1971. Historians trace an unbroken line from the students who marched in 1952 to the nation that exists today. Language was not just culture — it was the root of nationhood.' },
+  { keys:['barkat','barkat\'s','about barkat'],
+    r:'Abul Barkat was 22 years old, studying political science at Dhaka University. Born in Murshidabad, he was among the most vocal in the movement. He was shot in the chest near the Medical College gate and died that same evening. He is remembered as the symbol of the Language Movement — the youngest heart with the loudest voice.' },
+  { keys:['jabbar','jabbar\'s'],
+    r:'Abul Jabbar, 30, was perhaps the most heartbreaking case. He was not a protester at all. He had come to Dhaka from Gafargaon simply to visit his sick mother in hospital. A bullet found him in the crowd. He died not as a martyr by choice — but as a son. His story reminds us that history\'s violence does not always ask for permission.' }
+];
+
+function sendChat() {
+  var inp = document.getElementById('chatIn');
+  var q = inp.value.trim();
+  if (!q) return;
+  inp.value = '';
+  var box = document.getElementById('chatBox');
+
+  var userDiv = document.createElement('div');
+  userDiv.className = 'chat-msg user';
+  userDiv.innerHTML = '<div class="chat-bubble">' + q + '</div>';
+  box.appendChild(userDiv);
+
+  var loadId = 'load' + Date.now();
+  var aiDiv = document.createElement('div');
+  aiDiv.className = 'chat-msg ai';
+  aiDiv.id = loadId;
+  aiDiv.innerHTML = '<div class="chat-nm">History Guide</div><div class="chat-bubble ai-loading">✦ Thinking...</div>';
+  box.appendChild(aiDiv);
+  box.scrollTop = box.scrollHeight;
+
+  setTimeout(function(){
+    var lower = q.toLowerCase();
+    var reply = null;
+    var found = false;
+    for (var i = 0; i < chatResponses.length && !found; i++) {
+      var cr = chatResponses[i];
+      for (var j = 0; j < cr.keys.length; j++) {
+        if (lower.indexOf(cr.keys[j]) >= 0) { reply = cr.r; found = true; break; }
+      }
+    }
+    var loadEl = document.getElementById(loadId);
+    if (!loadEl) return;
+    if (found) {
+      loadEl.querySelector('.chat-bubble').textContent = reply;
+    } else {
+      // Show 3 clickable suggested questions
+      var suggestions = [
+        'Who were the five martyrs?',
+        'Why did the Language Movement happen?',
+        'What is the Shaheed Minar?',
+        'How did this lead to Bangladesh\'s independence?',
+        'What did UNESCO do in 1999?',
+        'Tell me about Abul Barkat.',
+        'Tell me about Abul Jabbar.'
+      ];
+      // Pick 3 random ones that aren\'t too similar to the question asked
+      var picks = suggestions.sort(function(){ return Math.random()-0.5; }).slice(0,3);
+      var html = '<div style="margin-bottom:0.5rem;color:var(--ash);font-style:italic;font-size:0.88rem">I know the most about the events of 1952. Perhaps one of these?</div>';
+      picks.forEach(function(s){
+        html += '<div class="chat-suggestion" onclick="askSuggestion(this,\'' + s.replace(/'/g,"\\'") + '\')">' + s + '</div>';
+      });
+      loadEl.querySelector('.chat-bubble').innerHTML = html;
+    }
+    box.scrollTop = box.scrollHeight;
+  }, 800);
+}
+
+
+function askSuggestion(el, q) {
+  // Remove the suggestion bubble
+  var bubble = el.closest('.chat-bubble');
+  if (bubble) bubble.innerHTML = '<span class="ai-loading">✦ Thinking...</span>';
+  var box = document.getElementById('chatBox');
+  // Add user message
+  var userDiv = document.createElement('div');
+  userDiv.className = 'chat-msg user';
+  userDiv.innerHTML = '<div class="chat-bubble">' + q + '</div>';
+  // Insert before the AI bubble
+  var aiMsg = bubble ? bubble.closest('.chat-msg') : null;
+  if (aiMsg) box.insertBefore(userDiv, aiMsg);
+  // Find answer
+  var lower = q.toLowerCase();
+  var reply = '';
+  var found = false;
+  for (var i = 0; i < chatResponses.length && !found; i++) {
+    var cr = chatResponses[i];
+    for (var j = 0; j < cr.keys.length; j++) {
+      if (lower.indexOf(cr.keys[j]) >= 0) { reply = cr.r; found = true; break; }
+    }
+  }
+  if (!reply) reply = 'I know the most about the Language Movement of 1952, the five martyrs, and the Shaheed Minar. Try asking about one of those.';
+  setTimeout(function(){
+    if (bubble) bubble.textContent = reply;
+    box.scrollTop = box.scrollHeight;
+  }, 600);
+}
+
+function toggleSound(){
+  soundEnabled=!soundEnabled;
+  document.getElementById('soundBtn').textContent=soundEnabled?'🔊 Sound On':'🔇 Sound Off';
+  if(soundEnabled&&!audioCtx){
+    audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+    startAmbient();
+  } else if(!soundEnabled&&audioCtx){
+    audioCtx.suspend();
+  } else if(soundEnabled&&audioCtx){
+    audioCtx.resume();
+  }
+}
+
+function playTone(type){
+  if(!soundEnabled||!audioCtx)return;
+  if(audioCtx.state==='suspended')audioCtx.resume();
+  const ctx=audioCtx;
+  if(type==='chime'){
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.connect(g);g.connect(ctx.destination);
+    o.frequency.setValueAtTime(880,ctx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(440,ctx.currentTime+0.4);
+    g.gain.setValueAtTime(0.12,ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.6);
+    o.type='sine';o.start();o.stop(ctx.currentTime+0.6);
+  } else if(type==='candle'){
+    [330,495,660].forEach((freq,i)=>{
+      const o=ctx.createOscillator(),g=ctx.createGain();
+      o.connect(g);g.connect(ctx.destination);
+      o.frequency.value=freq;o.type='sine';
+      g.gain.setValueAtTime(0,ctx.currentTime+i*0.12);
+      g.gain.linearRampToValueAtTime(0.07,ctx.currentTime+i*0.12+0.05);
+      g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+i*0.12+0.5);
+      o.start(ctx.currentTime+i*0.12);o.stop(ctx.currentTime+i*0.12+0.6);
+    });
+  } else if(type==='martyr'){
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.connect(g);g.connect(ctx.destination);
+    o.frequency.setValueAtTime(220,ctx.currentTime);
+    o.frequency.exponentialRampToValueAtTime(110,ctx.currentTime+1);
+    o.type='sine';g.gain.setValueAtTime(0.1,ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+1.2);
+    o.start();o.stop(ctx.currentTime+1.2);
+  } else if(type==='flower'){
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.connect(g);g.connect(ctx.destination);
+    o.frequency.setValueAtTime(528,ctx.currentTime);o.type='sine';
+    g.gain.setValueAtTime(0.1,ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.5);
+    o.start();o.stop(ctx.currentTime+0.5);
+  }
+}
+
+let ambStarted=false;
+function startAmbient(){
+  if(ambStarted||!audioCtx)return;
+  ambStarted=true;
+  const drone=audioCtx.createOscillator(),dg=audioCtx.createGain();
+  drone.connect(dg);dg.connect(audioCtx.destination);
+  drone.frequency.value=55;drone.type='sine';
+  dg.gain.setValueAtTime(0.035,audioCtx.currentTime);
+  drone.start();
+  function noise(){
+    if(!soundEnabled||!audioCtx||audioCtx.state==='suspended')return;
+    const buf=audioCtx.createBuffer(1,audioCtx.sampleRate*0.4,audioCtx.sampleRate);
+    const data=buf.getChannelData(0);
+    for(let i=0;i<data.length;i++)data[i]=(Math.random()*2-1)*0.0025;
+    const src=audioCtx.createBufferSource();
+    const bq=audioCtx.createBiquadFilter();
+    bq.type='bandpass';bq.frequency.value=350;bq.Q.value=0.5;
+    const g=audioCtx.createGain();g.gain.value=0.25;
+    src.buffer=buf;src.connect(bq);bq.connect(g);g.connect(audioCtx.destination);
+    src.start();src.stop(audioCtx.currentTime+0.4);
+    setTimeout(noise,Math.random()*700+200);
+  }
+  noise();
+}
+
+new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting&&soundEnabled&&audioCtx)playTone('chime');});
+},{threshold:0.6}).observe(document.getElementById('protest'));
+</script>
+<!-- TRIBUTE POPUP -->
+<div class="tribute-popup" id="tributePopup">
+  <div class="tribute-box">
+    <span class="tribute-flower" id="tributeFlowerEmoji">🌸</span>
+    <div class="tribute-bn" id="tributeBn"></div>
+    <div class="tribute-en" id="tributeEn"></div>
+    <button class="tribute-close" onclick="closeTributePopup()">আমি মনে রাখব — I will remember</button>
+  </div>
+</div>
+</body>
+</html>
